@@ -1,3 +1,5 @@
+## Books
+  A book on distrubuted systems http://book.mixu.net/distsys/
 ##Java Frameworks
 
 * All java frameworks & tools by type https://github.com/akullpp/awesome-java
