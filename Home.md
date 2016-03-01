@@ -6,6 +6,7 @@
 
 ## Process
 * [Software Release Management For Small Teams](https://www.toptal.com/devops/guide-release-management-for-small-teams?utm_source=toptal&utm_medium=user&utm_campaign=blog_box&utm_content=lateral#remote-developer-job)
+* How to Deploy Software https://zachholman.com/posts/deploying-software
 
 ##Java Frameworks
 * All java frameworks & tools by type https://github.com/akullpp/awesome-java
