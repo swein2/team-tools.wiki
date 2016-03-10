@@ -11,5 +11,8 @@
 ##Java Frameworks
 * All java frameworks & tools by type https://github.com/akullpp/awesome-java
 
+##Java Distributed 
+* Coordination & communication for a cluster node http://atomix.io/
+
 ##Markdown
 * Markdown reference https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
