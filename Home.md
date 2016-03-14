@@ -11,6 +11,9 @@
 ##Java Frameworks
 * All java frameworks & tools by type https://github.com/akullpp/awesome-java
 
+#DB
+* SQL Java lib http://jdbi.org/
+
 ##Java Distributed 
 * Coordination & communication for a cluster node http://atomix.io/
 
