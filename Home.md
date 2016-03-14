@@ -11,7 +11,7 @@
 ##Java Frameworks
 * All java frameworks & tools by type https://github.com/akullpp/awesome-java
 
-#DB
+###DB
 * SQL Java lib http://jdbi.org/
 
 ##Java Distributed 
