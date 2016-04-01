@@ -10,7 +10,7 @@
 
 ##Java Frameworks
 * All java frameworks & tools by type https://github.com/akullpp/awesome-java
-
+* Low latency http servlets http://blog.paralleluniverse.co/2016/03/30/http-server-benchmark/
 ###DB
 * SQL Java lib http://jdbi.org/
 
