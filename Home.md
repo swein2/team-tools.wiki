@@ -1,6 +1,7 @@
 ## Massive data processing
 * Book#1 http://dataintensive.net
 * MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
+* Avoid NOSQL (RU) http://eax.me/avoid-nosql/
 * Book#2 Highload2014 (RU)
 
 ## Monitoring tools
