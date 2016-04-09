@@ -1,5 +1,6 @@
 ## Massive data processing
 Book#1 http://dataintensive.net
+Использование MongoDB как основной метабазы в UGC-сервисах https://events.yandex.ru/lib/talks/1709/
 
 ## Monitoring tools
 * DripSat - good saas app monitoring https://dripstat.com/
