@@ -7,8 +7,9 @@
 * MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
 
 ### Postres
+* CitusDB https://www.citusdata.com/product/citus
 * CitusDB production case https://blog.cloudflare.com/scaling-out-postgresql-for-cloudflare-analytics-using-citusdb/
-
+* PostgreXL http://www.postgres-xl.org
 
 ## Monitoring tools
 * DripSat - good saas app monitoring https://dripstat.com/
