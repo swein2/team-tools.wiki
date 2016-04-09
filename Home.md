@@ -7,6 +7,7 @@
 * MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
 
 ### PostresSQL
+* PostgresSQL clustering wiki https://wiki.postgresql.org/wiki/Replication,_Clustering,_and_Connection_Pooling
 * Postgres­-XC, GridSQL, Stado, StormDB, Postgres-XL
 * pgbouncer + haproxy >> pgpool
 * CitusDB https://www.citusdata.com/product/citus
