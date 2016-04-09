@@ -6,10 +6,12 @@
 ### Mongo
 * MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
 
-### Postres
+### PostresSQL
+* Postgres­-XC, GridSQL, Stado, StormDB, Postgres-XL
 * CitusDB https://www.citusdata.com/product/citus
 * CitusDB production case https://blog.cloudflare.com/scaling-out-postgresql-for-cloudflare-analytics-using-citusdb/
 * PostgreXL http://www.postgres-xl.org
+* PostgreXl config example (RU) https://habrahabr.ru/post/253017/
 
 ## Monitoring tools
 * DripSat - good saas app monitoring https://dripstat.com/
