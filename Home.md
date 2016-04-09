@@ -1,8 +1,14 @@
 ## Massive data processing
 * Book#1 http://dataintensive.net
-* MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
-* Avoid NOSQL (RU) http://eax.me/avoid-nosql/
 * Book#2 Highload2014 (RU)
+* Avoid NOSQL (RU) http://eax.me/avoid-nosql/
+
+### Mongo
+* MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
+
+### Postres
+* CitusDB production case https://blog.cloudflare.com/scaling-out-postgresql-for-cloudflare-analytics-using-citusdb/
+
 
 ## Monitoring tools
 * DripSat - good saas app monitoring https://dripstat.com/
