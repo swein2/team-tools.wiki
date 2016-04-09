@@ -1,3 +1,6 @@
+## Massive data processing
+Book#1 http://dataintensive.net
+
 ## Monitoring tools
 * DripSat - good saas app monitoring https://dripstat.com/
 
