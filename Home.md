@@ -42,6 +42,7 @@
 
 ###Networking
 * Nice & fast cryo-over-tcp library https://github.com/EsotericSoftware/kryonet
+* JVM Serializers https://github.com/eishay/jvm-serializers/wiki
 
 ###Java Distributed 
 * Coordination & communication for a cluster node http://atomix.io/
