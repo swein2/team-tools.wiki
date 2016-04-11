@@ -34,6 +34,8 @@
 * SQL Java lib http://jdbi.org/
 ###Sockets
 * Shared Memory Sockets https://github.com/pcdv/jocket
+###GC Tuning
+* G1 & Parallel GC https://habrahabr.ru/post/269863/
 
 ##Java Distributed 
 * Coordination & communication for a cluster node http://atomix.io/
