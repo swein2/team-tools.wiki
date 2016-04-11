@@ -32,6 +32,8 @@
 * Low latency http servlets http://blog.paralleluniverse.co/2016/03/30/http-server-benchmark/
 ###DB
 * SQL Java lib http://jdbi.org/
+###Sockets
+* Shared Memory Sockets https://github.com/pcdv/jocket
 
 ##Java Distributed 
 * Coordination & communication for a cluster node http://atomix.io/
