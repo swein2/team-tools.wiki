@@ -36,6 +36,8 @@
 * Shared Memory Sockets https://github.com/pcdv/jocket
 ###GC Tuning
 * G1 & Parallel GC (RU) https://habrahabr.ru/post/269863/
+###Networking
+* Nice & fast cryo-over-tcp library https://github.com/EsotericSoftware/kryonet
 
 ##Java Distributed 
 * Coordination & communication for a cluster node http://atomix.io/
