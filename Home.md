@@ -30,16 +30,20 @@
 ##Java Frameworks
 * All java frameworks & tools by type https://github.com/akullpp/awesome-java
 * Low latency http servlets http://blog.paralleluniverse.co/2016/03/30/http-server-benchmark/
+
 ###DB
 * SQL Java lib http://jdbi.org/
+
 ###Sockets
 * Shared Memory Sockets https://github.com/pcdv/jocket
+
 ###GC Tuning
 * G1 & Parallel GC (RU) https://habrahabr.ru/post/269863/
+
 ###Networking
 * Nice & fast cryo-over-tcp library https://github.com/EsotericSoftware/kryonet
 
-##Java Distributed 
+###Java Distributed 
 * Coordination & communication for a cluster node http://atomix.io/
 
 ##Markdown
