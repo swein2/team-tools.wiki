@@ -1,4 +1,5 @@
 ## Massive data processing
+* NewSQL comparison http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis
 * Book#1 http://dataintensive.net
 * Book#2 Highload2014 (RU)
 * Avoid NOSQL (RU) http://eax.me/avoid-nosql/
