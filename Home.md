@@ -28,6 +28,10 @@
 * [Software Release Management For Small Teams](https://www.toptal.com/devops/guide-release-management-for-small-teams?utm_source=toptal&utm_medium=user&utm_campaign=blog_box&utm_content=lateral#remote-developer-job)
 * How to Deploy Software https://zachholman.com/posts/deploying-software
 
+## Kafka
+* Java Api tutorial http://www.confluent.io/blog/tutorial-getting-started-with-the-new-apache-kafka-0.9-consumer-client
+
+
 ##Java Frameworks
 * All java frameworks & tools by type https://github.com/akullpp/awesome-java
 * Low latency http servlets http://blog.paralleluniverse.co/2016/03/30/http-server-benchmark/
