@@ -56,3 +56,6 @@
 
 ##Markdown
 * Markdown reference https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+
+##Rest
+* RestEASY vs Jersey vs CXF http://dummywarhead.blogspot.ru/2014/12/performance-comparison-of-jax-rs-20.html
