@@ -59,6 +59,7 @@
 
 ##Rest
 * RestEASY vs Jersey vs CXF http://dummywarhead.blogspot.ru/2014/12/performance-comparison-of-jax-rs-20.html
+* JAX-RS Performance comparison https://github.com/smallnest/Jax-RS-Performance-Comparison
 * transport: tomcat, jetty
 * jax-rs impl: cxf, jersey, resteasy
 * json obj mapper: jackson
