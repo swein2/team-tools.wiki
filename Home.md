@@ -35,7 +35,7 @@
 
 ##Java Frameworks
 * All java frameworks & tools by type https://github.com/akullpp/awesome-java
-* Low latency http servlets http://blog.paralleluniverse.co/2016/03/30/http-server-benchmark/
+* Good java stack eplained https://dzone.com/articles/zlwell-written-java
 
 ###DB
 * SQL Java lib http://jdbi.org/
@@ -57,9 +57,10 @@
 ##Markdown
 * Markdown reference https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
-##Rest
+##Rest & HTTP
 * RestEASY vs Jersey vs CXF http://dummywarhead.blogspot.ru/2014/12/performance-comparison-of-jax-rs-20.html
 * JAX-RS Performance comparison https://github.com/smallnest/Jax-RS-Performance-Comparison
+* Low latency http servlets http://blog.paralleluniverse.co/2016/03/30/http-server-benchmark/
 * transport: tomcat, jetty
 * jax-rs impl: cxf, jersey, resteasy
 * json obj mapper: jackson
