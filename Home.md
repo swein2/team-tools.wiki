@@ -30,6 +30,7 @@
 * Pro Git https://git-scm.com/book/en/v2
 * Pretty Print http://stackoverflow.com/questions/1057564/pretty-git-branch-graphs
 * Git Flow explained http://nvie.com/posts/a-successful-git-branching-model/
+* GitHubFlow vs GitLabFlow vs GitFlow http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow/35915110#35915110
 
 ## Process
 * [Software Release Management For Small Teams](https://www.toptal.com/devops/guide-release-management-for-small-teams?utm_source=toptal&utm_medium=user&utm_campaign=blog_box&utm_content=lateral#remote-developer-job)
