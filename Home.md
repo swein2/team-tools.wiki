@@ -26,6 +26,9 @@
 ## Books
 * A book on distrubuted systems http://book.mixu.net/distsys/
 
+## Git
+* Pro Git https://git-scm.com/book/en/v2
+
 ## Process
 * [Software Release Management For Small Teams](https://www.toptal.com/devops/guide-release-management-for-small-teams?utm_source=toptal&utm_medium=user&utm_campaign=blog_box&utm_content=lateral#remote-developer-job)
 * How to Deploy Software https://zachholman.com/posts/deploying-software
