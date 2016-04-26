@@ -8,6 +8,11 @@
 * Distributed Log Library https://github.com/jkff/greg
 * Parse Log & Visualize concurrent events http://jkff.info/software/timeplotters/
 
+### Cluser:Logs
+* NXLOG or LogStash or Graylogs2
+* LogStash + ElasticSearch (+optionally Kibana)
+
+
 ### Mongo
 * MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
 
