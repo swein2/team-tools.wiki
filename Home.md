@@ -73,4 +73,6 @@
 * transport: tomcat, jetty
 * jax-rs impl: cxf, jersey, resteasy
 * json obj mapper: jackson
-* documentation: swagger 
+* REST Documentation generator
+  Carte https://github.com/Wiredcraft/carte , ex: http://wiredcraft.com/carte/
+  Swagger https://github.com/swagger-api/swagger-core/wiki/Swagger-Core-JAX-RS-Project-Setup-1.5.X
