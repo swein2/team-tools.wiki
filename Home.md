@@ -1,3 +1,6 @@
+## To-Watch
+* "How NOT to Measure Latency" by Gil Tene  https://www.youtube.com/watch?v=lJ8ydIuPFeU&feature=youtu.be
+
 ## Massive data processing
 * NewSQL comparison http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis
 * Book#1 http://dataintensive.net
@@ -81,3 +84,5 @@
 * REST Documentation generator
   * Carte https://github.com/Wiredcraft/carte , ex: http://wiredcraft.com/carte/
   * Swagger https://github.com/swagger-api/swagger-core/wiki/Swagger-Core-JAX-RS-Project-Setup-1.5.X
+
+
