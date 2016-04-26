@@ -1,5 +1,5 @@
 ## To-Watch
-* "How NOT to Measure Latency" by Gil Tene  https://www.youtube.com/watch?v=lJ8ydIuPFeU&feature=youtu.be
+
 
 ## Massive data processing
 * NewSQL comparison http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis
@@ -15,6 +15,9 @@
 * NXLOG or LogStash or Graylogs2
 * LogStash + ElasticSearch (+optionally Kibana)
 
+### Cluster:Latency
+* Everything You Know About Latency Is Wrong http://bravenewgeek.com/everything-you-know-about-latency-is-wrong/
+* "How NOT to Measure Latency" by Gil Tene  https://www.youtube.com/watch?v=lJ8ydIuPFeU&feature=youtu.be
 
 ### Mongo
 * MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
