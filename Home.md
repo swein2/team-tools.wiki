@@ -6,6 +6,7 @@
 * Big Data Intro https://habrahabr.ru/company/dca/blog/267361/, https://habrahabr.ru/company/dca/blog/268277/, https://habrahabr.ru/company/dca/blog/270453/, https://habrahabr.ru/company/dca/blog/280700/
 * Java Chronicle http://chronicle.software/products/chronicle-queue/
 * Distributed Log Library https://github.com/jkff/greg
+* Parse Log & Visualize concurrent events http://jkff.info/software/timeplotters/
 
 ### Mongo
 * MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
