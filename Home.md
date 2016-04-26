@@ -12,6 +12,8 @@
 * Parse Log & Visualize concurrent events http://jkff.info/software/timeplotters/
 * Spring-Cloud http://projects.spring.io/spring-cloud/, http://www.javaworld.com/article/2927920/cloud-computing/build-self-healing-distributed-systems-with-spring-cloud.html 
 
+### Cluster:Theory
+* Systems that Run Forever Self-heal and Scale http://www.infoq.com/presentations/self-heal-scalable-system
 
 ### Cluser:Logs
 * NXLOG or LogStash or Graylogs2
