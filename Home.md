@@ -7,6 +7,7 @@
 * Big Data Intro https://habrahabr.ru/company/dca/blog/267361/, https://habrahabr.ru/company/dca/blog/268277/, https://habrahabr.ru/company/dca/blog/270453/, https://habrahabr.ru/company/dca/blog/280700/
 * Java Chronicle http://chronicle.software/products/chronicle-queue/
 * Spring-Cloud http://projects.spring.io/spring-cloud/, http://www.javaworld.com/article/2927920/cloud-computing/build-self-healing-distributed-systems-with-spring-cloud.html 
+* Redis Overflow to Disk Alternatives http://stackoverflow.com/questions/18447380/is-there-something-like-redis-db-but-not-limited-with-ram-size
 
 ### Cluster:Messaging
 * Kafka
