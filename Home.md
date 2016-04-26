@@ -10,6 +10,8 @@
 * Java Chronicle http://chronicle.software/products/chronicle-queue/
 * Distributed Log Library https://github.com/jkff/greg
 * Parse Log & Visualize concurrent events http://jkff.info/software/timeplotters/
+* Spring-Cloud http://projects.spring.io/spring-cloud/, http://www.javaworld.com/article/2927920/cloud-computing/build-self-healing-distributed-systems-with-spring-cloud.html 
+
 
 ### Cluser:Logs
 * NXLOG or LogStash or Graylogs2
