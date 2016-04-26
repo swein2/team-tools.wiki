@@ -17,7 +17,7 @@
     * http://stackoverflow.com/questions/17205561/data-modeling-with-kafka-topics-and-partitions
     * http://kafka.apache.org/documentation.html#consumerconfigs see partition.assignment.strategy
 * MongoDB as Message Queue  http://www.slideshare.net/mongodb/mongodb-as-message-queue
-* HornetQ http://hornetq.jboss.org/
+* HornetQ http://hornetq.jboss.org/ , http://docs.jboss.org/hornetq/2.4.0.Final/docs/user-manual/html/index.html
 
 ### Cluster:Use-Cases
 * Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
