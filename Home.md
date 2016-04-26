@@ -10,6 +10,7 @@
 
 ### Cluster:Messaging
 * Kafka http://www.michael-noll.com/blog/2013/03/13/running-a-multi-broker-apache-kafka-cluster-on-a-single-node/
+* MongoDB as Message Queue  http://www.slideshare.net/mongodb/mongodb-as-message-queue
 
 ### Cluster:Use-Cases
 * Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
