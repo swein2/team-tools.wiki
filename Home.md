@@ -13,7 +13,7 @@
 
 ### Cluster:Use-Cases
 * Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
-* Server Density - https://blog.serverdensity.com/server-alerts-a-step-by-step-look-behind-the-scenes/
+* Server Density - https://blog.serverdensity.com/server-alerts-a-step-by-step-look-behind-the-scenes/ , https://blog.serverdensity.com/replacing-rabbitmq-with-mongodb/
 
 ### Cluster:Theory
 * Book#1 http://dataintensive.net
