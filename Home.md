@@ -11,7 +11,7 @@
 ### Cluster:Messaging
 * Kafka Tutorial http://kafka.apache.org/documentation.html
 * Kafka Explained http://www.michael-noll.com/blog/2013/03/13/running-a-multi-broker-apache-kafka-cluster-on-a-single-node/
-* Kafka Partitioning http://stackoverflow.com/questions/18202986/kafka-partitioner-class-assign-message-to-partition-within-topic-using-key
+* Kafka Partitioning http://stackoverflow.com/questions/18202986/kafka-partitioner-class-assign-message-to-partition-within-topic-using-key , http://stackoverflow.com/questions/17205561/data-modeling-with-kafka-topics-and-partitions
 * MongoDB as Message Queue  http://www.slideshare.net/mongodb/mongodb-as-message-queue
 
 ### Cluster:Use-Cases
