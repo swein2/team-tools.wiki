@@ -3,21 +3,22 @@
 
 ## Massive data processing
 * NewSQL comparison http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis
-* Book#1 http://dataintensive.net
-* Book#2 Highload2014 (RU)
 * Avoid NOSQL (RU) http://eax.me/avoid-nosql/
 * Big Data Intro https://habrahabr.ru/company/dca/blog/267361/, https://habrahabr.ru/company/dca/blog/268277/, https://habrahabr.ru/company/dca/blog/270453/, https://habrahabr.ru/company/dca/blog/280700/
 * Java Chronicle http://chronicle.software/products/chronicle-queue/
-* Distributed Log Library https://github.com/jkff/greg
-* Parse Log & Visualize concurrent events http://jkff.info/software/timeplotters/
+
 * Spring-Cloud http://projects.spring.io/spring-cloud/, http://www.javaworld.com/article/2927920/cloud-computing/build-self-healing-distributed-systems-with-spring-cloud.html 
 
 ### Cluster:Theory
 * Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
+* Book#1 http://dataintensive.net
+* Book#2 Highload2014 (RU)
 
 ### Cluser:Logs
 * NXLOG or LogStash or Graylogs2
 * LogStash + ElasticSearch (+optionally Kibana)
+* Distributed Log Library https://github.com/jkff/greg
+* Parse Log & Visualize concurrent events http://jkff.info/software/timeplotters/
 
 ### Cluster:Latency
 * Everything You Know About Latency Is Wrong http://bravenewgeek.com/everything-you-know-about-latency-is-wrong/
