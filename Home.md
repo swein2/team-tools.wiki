@@ -13,7 +13,7 @@
 * Spring-Cloud http://projects.spring.io/spring-cloud/, http://www.javaworld.com/article/2927920/cloud-computing/build-self-healing-distributed-systems-with-spring-cloud.html 
 
 ### Cluster:Theory
-* Systems that Run Forever Self-heal and Scale http://www.infoq.com/presentations/self-heal-scalable-system
+* Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
 
 ### Cluser:Logs
 * NXLOG or LogStash or Graylogs2
