@@ -99,6 +99,9 @@
 ##Markdown
 * Markdown reference https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
+## Formats
+* JSON https://learnxinyminutes.com/docs/json/
+
 ##Rest & HTTP
 * RestEASY vs Jersey vs CXF http://dummywarhead.blogspot.ru/2014/12/performance-comparison-of-jax-rs-20.html
 * JAX-RS Performance comparison https://github.com/smallnest/Jax-RS-Performance-Comparison
