@@ -102,7 +102,9 @@
 * Low latency http servlets http://blog.paralleluniverse.co/2016/03/30/http-server-benchmark/
 * transport: tomcat, jetty
 * jax-rs impl: cxf, jersey, resteasy
-* json obj mapper: jackson
+* json obj mapper: jackson https://github.com/FasterXML/jackson-databind/
+  * tutorial#1 http://wiki.fasterxml.com/JacksonInFiveMinutes
+  * examples#1 http://www.mkyong.com/java/jackson-2-convert-java-object-to-from-json/
 * REST Documentation generator
   * Carte https://github.com/Wiredcraft/carte , ex: http://wiredcraft.com/carte/
   * Swagger https://github.com/swagger-api/swagger-core/wiki/Swagger-Core-JAX-RS-Project-Setup-1.5.X
