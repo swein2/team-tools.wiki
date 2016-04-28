@@ -1,5 +1,8 @@
 ## To-Watch
 
+## Software Engineering:Conceptions
+* Event sourcing http://martinfowler.com/eaaDev/EventSourcing.html
+* Disruptor http://lmax-exchange.github.io/disruptor/
 
 ## Massive data processing
 * NewSQL comparison http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis
