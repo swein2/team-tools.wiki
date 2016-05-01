@@ -13,6 +13,11 @@
 * Spring-Cloud http://projects.spring.io/spring-cloud/, http://www.javaworld.com/article/2927920/cloud-computing/build-self-healing-distributed-systems-with-spring-cloud.html 
 * Redis Overflow to Disk Alternatives http://stackoverflow.com/questions/18447380/is-there-something-like-redis-db-but-not-limited-with-ram-size
 
+### Cluster:InMemory Data Grid
+* Hazelcast vs GridGain(Ignite)
+  * http://stackoverflow.com/questions/31932836/hazelcast-vs-ignite-benchmark
+  * https://dzone.com/articles/comparison-gridcloud-computing
+
 ### Cluster:Messaging
 * Kafka
   * Kafka Tutorial http://kafka.apache.org/documentation.html
