@@ -115,4 +115,8 @@
   * Carte https://github.com/Wiredcraft/carte , ex: http://wiredcraft.com/carte/
   * Swagger https://github.com/swagger-api/swagger-core/wiki/Swagger-Core-JAX-RS-Project-Setup-1.5.X
 
-
+# Monitoring
+* graphite
+  * statsd
+    * statsd https://github.com/etsy/statsd/blob/master/docs/metric_types.md
+    * statsd java api http://blog.mirajavora.com/logging-custom-metrics-with-statsd/
