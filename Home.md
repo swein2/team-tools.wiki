@@ -14,6 +14,7 @@
 * Redis Overflow to Disk Alternatives http://stackoverflow.com/questions/18447380/is-there-something-like-redis-db-but-not-limited-with-ram-size
 * Spark
   * Parse Logs on Spark https://databricks.gitbooks.io/databricks-spark-reference-applications/content/logs_analyzer/chapter1/spark.html
+  * Parse Logs on Spark v2 http://www.slideshare.net/jetlore/spark-and-shark-lightningfast-analytics-over-hadoop-and-hive-data
 
 ### Cluster:InMemory Data Grid
 * Hazelcast vs GridGain(Ignite)
