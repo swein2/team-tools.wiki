@@ -16,6 +16,7 @@
   * Parse Logs on Spark https://databricks.gitbooks.io/databricks-spark-reference-applications/content/logs_analyzer/chapter1/spark.html
   * Parse Logs on Spark v2 http://www.slideshare.net/jetlore/spark-and-shark-lightningfast-analytics-over-hadoop-and-hive-data
   * 1PB Sort https://databricks.com/blog/2014/10/10/spark-petabyte-sort.html
+  * Best practices http://mammothdata.com/9-tips-for-best-practices-with-spark/
 * BlinkDB for fast probability queries for TBs of data http://blinkdb.org/
 * Fast Distributed File System http://alluxio.org/documentation/v1.0.1/en/
 
