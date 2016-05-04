@@ -22,6 +22,10 @@
 * BlinkDB for fast probability queries for TBs of data http://blinkdb.org/
 * Fast Distributed File System http://alluxio.org/documentation/v1.0.1/en/
 
+### Cluster:Management
+* Kubernetes http://kubernetes.io/docs/admin/resourcequota/
+* Swarm v. Fleet v. Kubernetes v. Mesos https://www.oreilly.com/ideas/swarm-v-fleet-v-kubernetes-v-mesos
+
 ### Cluster:InMemory Data Grid
 * Hazelcast vs GridGain(Ignite)
   * http://stackoverflow.com/questions/31932836/hazelcast-vs-ignite-benchmark
