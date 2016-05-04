@@ -14,6 +14,7 @@
 * Spring-Cloud http://projects.spring.io/spring-cloud/, http://www.javaworld.com/article/2927920/cloud-computing/build-self-healing-distributed-systems-with-spring-cloud.html 
 * Redis Overflow to Disk Alternatives http://stackoverflow.com/questions/18447380/is-there-something-like-redis-db-but-not-limited-with-ram-size
 * Spark
+  * Making big data analytics in real-time http://www.slideshare.net/anhphuoc7/making-big-data-analytics-interactive-and-realtime-15513853
   * Parse Logs on Spark https://databricks.gitbooks.io/databricks-spark-reference-applications/content/logs_analyzer/chapter1/spark.html
   * Parse Logs on Spark v2 http://www.slideshare.net/jetlore/spark-and-shark-lightningfast-analytics-over-hadoop-and-hive-data
   * 1PB Sort https://databricks.com/blog/2014/10/10/spark-petabyte-sort.html
