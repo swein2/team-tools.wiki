@@ -12,6 +12,8 @@
 * Java Chronicle http://chronicle.software/products/chronicle-queue/
 * Spring-Cloud http://projects.spring.io/spring-cloud/, http://www.javaworld.com/article/2927920/cloud-computing/build-self-healing-distributed-systems-with-spring-cloud.html 
 * Redis Overflow to Disk Alternatives http://stackoverflow.com/questions/18447380/is-there-something-like-redis-db-but-not-limited-with-ram-size
+* Spark
+  * Parse Logs on Spark https://databricks.gitbooks.io/databricks-spark-reference-applications/content/logs_analyzer/chapter1/spark.html
 
 ### Cluster:InMemory Data Grid
 * Hazelcast vs GridGain(Ignite)
