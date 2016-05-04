@@ -6,6 +6,7 @@
 * Why Linked List sux http://larshagencpp.github.io/blog/2016/05/01/a-cache-miss-is-not-a-cache-miss
 
 ## Massive data processing
+* Good Big Data Stack http://mammothdata.com/stack/
 * NewSQL comparison http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis
 * Avoid NOSQL (RU) http://eax.me/avoid-nosql/
 * Big Data Intro https://habrahabr.ru/company/dca/blog/267361/, https://habrahabr.ru/company/dca/blog/268277/, https://habrahabr.ru/company/dca/blog/270453/, https://habrahabr.ru/company/dca/blog/280700/
