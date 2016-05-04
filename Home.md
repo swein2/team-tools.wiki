@@ -25,6 +25,7 @@
 ### Cluster:Management
 * Kubernetes http://kubernetes.io/docs/admin/resourcequota/
 * Swarm v. Fleet v. Kubernetes v. Mesos https://www.oreilly.com/ideas/swarm-v-fleet-v-kubernetes-v-mesos
+* Helix (API) http://helix.apache.org/
 
 ### Cluster:InMemory Data Grid
 * Hazelcast vs GridGain(Ignite)
