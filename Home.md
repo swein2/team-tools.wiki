@@ -22,12 +22,14 @@
 
 ### Cluster:Messaging
 * Kafka
-  * Kafka Tutorial http://kafka.apache.org/documentation.html
+  * Tutorial http://kafka.apache.org/documentation.html
   * Kafka Explained http://www.michael-noll.com/blog/2013/03/13/running-a-multi-broker-apache-kafka-cluster-on-a-single-node/
-  * Kafka Partitioning 
+  * Partitioning 
     * http://stackoverflow.com/questions/18202986/kafka-partitioner-class-assign-message-to-partition-within-topic-using-key 
     * http://stackoverflow.com/questions/17205561/data-modeling-with-kafka-topics-and-partitions
     * http://kafka.apache.org/documentation.html#consumerconfigs see partition.assignment.strategy
+  * Performance https://engineering.linkedin.com/kafka/benchmarking-apache-kafka-2-million-writes-second-three-cheap-machines
+  * Java Api tutorial http://www.confluent.io/blog/tutorial-getting-started-with-the-new-apache-kafka-0.9-consumer-client
 * MongoDB as Message Queue  http://www.slideshare.net/mongodb/mongodb-as-message-queue
 * HornetQ http://hornetq.jboss.org/ , http://docs.jboss.org/hornetq/2.4.0.Final/docs/user-manual/html/index.html
 
@@ -79,8 +81,7 @@
 * [Software Release Management For Small Teams](https://www.toptal.com/devops/guide-release-management-for-small-teams?utm_source=toptal&utm_medium=user&utm_campaign=blog_box&utm_content=lateral#remote-developer-job)
 * How to Deploy Software https://zachholman.com/posts/deploying-software
 
-## Kafka
-* Java Api tutorial http://www.confluent.io/blog/tutorial-getting-started-with-the-new-apache-kafka-0.9-consumer-client
+
 
 
 ##Java Frameworks
