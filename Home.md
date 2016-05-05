@@ -27,6 +27,8 @@
   * Spark Streaming with Kafka http://www.michael-noll.com/blog/2014/10/01/kafka-spark-streaming-integration-example-tutorial/
 * BlinkDB for fast probability queries for TBs of data http://blinkdb.org/
 * Fast Distributed File System http://alluxio.org/documentation/v1.0.1/en/
+* Aerospike Key-Value low latency db http://www.aerospike.com/products/#products-community
+  * Aerospike in RTB http://www.slideshare.net/AerospikeDB/aerospike-comparing-nosql-databases-for-rtb
 
 ### Cluster:Management
 * Kubernetes http://kubernetes.io/docs/admin/resourcequota/
