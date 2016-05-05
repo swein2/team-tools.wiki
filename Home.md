@@ -25,6 +25,7 @@
   * Best practices http://mammothdata.com/9-tips-for-best-practices-with-spark/
   * Spark HW Requirements http://spark.apache.org/docs/latest/hardware-provisioning.html
   * Spark Streaming with Kafka http://www.michael-noll.com/blog/2014/10/01/kafka-spark-streaming-integration-example-tutorial/
+  * Spark is faster than Map-Reduce https://www.quora.com/What-makes-Spark-faster-than-MapReduce
 * BlinkDB for fast probability queries for TBs of data http://blinkdb.org/
 * Fast Distributed File System http://alluxio.org/documentation/v1.0.1/en/
 * Aerospike Key-Value low latency db http://www.aerospike.com/products/#products-community
