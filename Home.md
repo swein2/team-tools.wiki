@@ -1,5 +1,9 @@
 ## To-Watch
 
+## Fun
+* Cloud containers https://habrahabr.ru/post/276539/
+* Docker https://www.youtube.com/watch?v=PivpCKEiQOQ
+
 ## Software Engineering:Conceptions
 * Event sourcing http://martinfowler.com/eaaDev/EventSourcing.html
 * Disruptor http://lmax-exchange.github.io/disruptor/
