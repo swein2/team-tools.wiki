@@ -28,10 +28,12 @@
 * BlinkDB for fast probability queries for TBs of data http://blinkdb.org/
 * Fast Distributed File System http://alluxio.org/documentation/v1.0.1/en/
 * Aerospike Key-Value low latency db http://www.aerospike.com/products/#products-community
-  * Aerospike in RTB http://www.slideshare.net/AerospikeDB/aerospike-comparing-nosql-databases-for-rtb
+  * Aerospike (RTB) http://www.slideshare.net/AerospikeDB/aerospike-comparing-nosql-databases-for-rtb
+  * in RTB (bigger load) http://www.slideshare.net/VolhaBanadyseva/brian-bulkowski-aerospike?next_slideshow=1
+  * vs Cassandra (RTB) http://www.slideshare.net/VolhaBanadyseva/tadas-pivorius-married-to-cassandra
   * vs Mongo (ads & large scale wins) http://stackoverflow.com/questions/25208914/has-anyone-worked-with-aerospike-how-does-it-compare-to-mongodb
   * vs Others (same) https://www.quora.com/Who-has-moved-to-Aerospike-from-other-NoSQL-solutions-and-why
-  * vs Cassandra (ads) http://www.slideshare.net/VolhaBanadyseva/tadas-pivorius-married-to-cassandra
+
 
 ### Cluster:Management
 * Kubernetes http://kubernetes.io/docs/admin/resourcequota/
