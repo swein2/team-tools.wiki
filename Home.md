@@ -45,6 +45,7 @@
   * Java Api tutorial http://www.confluent.io/blog/tutorial-getting-started-with-the-new-apache-kafka-0.9-consumer-client
 * MongoDB as Message Queue  http://www.slideshare.net/mongodb/mongodb-as-message-queue
 * HornetQ http://hornetq.jboss.org/ , http://docs.jboss.org/hornetq/2.4.0.Final/docs/user-manual/html/index.html
+* Hermes, http api over Kafka+Zookeper+Graphite http://hermes-pubsub.readthedocs.io/en/latest/
 
 ### Cluster:Use-Cases
 * Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
