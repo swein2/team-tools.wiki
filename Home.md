@@ -24,6 +24,7 @@
   * 1PB Sort https://databricks.com/blog/2014/10/10/spark-petabyte-sort.html
   * Best practices http://mammothdata.com/9-tips-for-best-practices-with-spark/
   * Spark HW Requirements http://spark.apache.org/docs/latest/hardware-provisioning.html
+  * Spark Streaming with Kafka http://www.michael-noll.com/blog/2014/10/01/kafka-spark-streaming-integration-example-tutorial/
 * BlinkDB for fast probability queries for TBs of data http://blinkdb.org/
 * Fast Distributed File System http://alluxio.org/documentation/v1.0.1/en/
 
