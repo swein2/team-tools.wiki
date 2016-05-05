@@ -26,6 +26,7 @@
   * Spark HW Requirements http://spark.apache.org/docs/latest/hardware-provisioning.html
   * Spark Streaming with Kafka http://www.michael-noll.com/blog/2014/10/01/kafka-spark-streaming-integration-example-tutorial/
   * Spark is faster than Map-Reduce https://www.quora.com/What-makes-Spark-faster-than-MapReduce
+  * Spark-Cassandra integration https://www.codementor.io/data-science/tutorial/installing-cassandra-spark-linux-debian-ubuntu-14
 * BlinkDB for fast probability queries for TBs of data http://blinkdb.org/
 * Fast Distributed File System http://alluxio.org/documentation/v1.0.1/en/
 * Aerospike Key-Value low latency db http://www.aerospike.com/products/#products-community
