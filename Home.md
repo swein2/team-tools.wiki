@@ -29,7 +29,8 @@
 * Fast Distributed File System http://alluxio.org/documentation/v1.0.1/en/
 * Aerospike Key-Value low latency db http://www.aerospike.com/products/#products-community
   * Aerospike in RTB http://www.slideshare.net/AerospikeDB/aerospike-comparing-nosql-databases-for-rtb
-  * vs Mongo http://stackoverflow.com/questions/25208914/has-anyone-worked-with-aerospike-how-does-it-compare-to-mongodb
+  * vs Mongo (ads & large scale wins) http://stackoverflow.com/questions/25208914/has-anyone-worked-with-aerospike-how-does-it-compare-to-mongodb
+  * vs Others (same) https://www.quora.com/Who-has-moved-to-Aerospike-from-other-NoSQL-solutions-and-why
 
 ### Cluster:Management
 * Kubernetes http://kubernetes.io/docs/admin/resourcequota/
