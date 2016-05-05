@@ -2,7 +2,7 @@
 
 ## Fun
 * Cloud containers https://habrahabr.ru/post/276539/
-* Docker https://www.youtube.com/watch?v=PivpCKEiQOQ
+* Docker https://zwischenzugs.wordpress.com/2016/04/12/hitler-uses-docker-annotated/
 
 ## Software Engineering:Conceptions
 * Event sourcing http://martinfowler.com/eaaDev/EventSourcing.html
