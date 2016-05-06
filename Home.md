@@ -24,6 +24,7 @@
 * Redis
   * Redis Overflow to Disk Alternatives http://stackoverflow.com/questions/18447380/is-there-something-like-redis-db-but-not-limited-with-ram-size
 * Cassandra
+  * Secondary Index Issues http://stackoverflow.com/questions/29692738/how-do-secondary-indexes-work-in-cassandra
   * Node size https://www.quora.com/How-much-data-can-a-single-node-in-a-Cassandra-cluster-handle-Are-there-configuration-settings-to-set-the-data-size-limit-the-data-size-on-the-node
 * Spark
   * Making big data analytics in real-time http://www.slideshare.net/anhphuoc7/making-big-data-analytics-interactive-and-realtime-15513853
