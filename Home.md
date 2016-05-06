@@ -13,6 +13,7 @@
 * Book#1 http://dataintensive.net
 * Book#2 Highload2014 (RU)
 * A book on distrubuted systems http://book.mixu.net/distsys/
+* Awesome Big Data https://github.com/onurakpolat/awesome-bigdata/blob/master/README.md
 * Compare NoSQL DBs https://www.digitalocean.com/community/tutorials/a-comparison-of-nosql-database-management-systems-and-models
 * Compare NoSQL DBs http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis
 * Good Big Data Stack http://mammothdata.com/stack/
@@ -56,11 +57,12 @@
   * PostgresSQL clustering wiki https://wiki.postgresql.org/wiki/Replication,_Clustering,_and_Connection_Pooling
   * Postgres­-XC, GridSQL, Stado, StormDB, Postgres-XL
   * pgbouncer + haproxy >> pgpool
-  * CitusDB https://www.citusdata.com/product/citus
+  * **CitusDB **https://www.citusdata.com/product/citus
   * CitusDB production case https://blog.cloudflare.com/scaling-out-postgresql-for-cloudflare-analytics-using-citusdb/
   * GreenPlum http://greenplum.org/gpdb-sandbox-tutorials/
   * PostgreXL http://www.postgres-xl.org
   * PostgreXl config example (RU) https://habrahabr.ru/post/253017/
+* HP Vertica
 
 ## Cluster:Management
 * Kubernetes http://kubernetes.io/docs/admin/resourcequota/
