@@ -9,14 +9,18 @@
 * Disruptor http://lmax-exchange.github.io/disruptor/
 * Why Linked List sux http://larshagencpp.github.io/blog/2016/05/01/a-cache-miss-is-not-a-cache-miss
 
-## Massive data processing
+## BigData:Conceptions
+* Book#1 http://dataintensive.net
+* Book#2 Highload2014 (RU)
+* Compare NoSQL DBs https://www.digitalocean.com/community/tutorials/a-comparison-of-nosql-database-management-systems-and-models
+* Compare NoSQL DBs http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis
 * Good Big Data Stack http://mammothdata.com/stack/
-* NewSQL comparison http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis
-* Avoid NOSQL (RU) http://eax.me/avoid-nosql/
+* Why Avoid NOSQL (RU) http://eax.me/avoid-nosql/
 * Big Data Intro https://habrahabr.ru/company/dca/blog/267361/, https://habrahabr.ru/company/dca/blog/268277/, https://habrahabr.ru/company/dca/blog/270453/, https://habrahabr.ru/company/dca/blog/280700/
-* Java Chronicle http://chronicle.software/products/chronicle-queue/
-* Spring-Cloud http://projects.spring.io/spring-cloud/, http://www.javaworld.com/article/2927920/cloud-computing/build-self-healing-distributed-systems-with-spring-cloud.html 
-* Redis Overflow to Disk Alternatives http://stackoverflow.com/questions/18447380/is-there-something-like-redis-db-but-not-limited-with-ram-size
+
+## BigData Systems
+* Redis
+  * Redis Overflow to Disk Alternatives http://stackoverflow.com/questions/18447380/is-there-something-like-redis-db-but-not-limited-with-ram-size
 * Cassandra
   * Node size https://www.quora.com/How-much-data-can-a-single-node-in-a-Cassandra-cluster-handle-Are-there-configuration-settings-to-set-the-data-size-limit-the-data-size-on-the-node
 * Spark
@@ -38,19 +42,31 @@
   * vs Cassandra (RTB) http://www.slideshare.net/VolhaBanadyseva/tadas-pivorius-married-to-cassandra
   * vs Mongo (ads & large scale wins) http://stackoverflow.com/questions/25208914/has-anyone-worked-with-aerospike-how-does-it-compare-to-mongodb
   * vs Others (same) https://www.quora.com/Who-has-moved-to-Aerospike-from-other-NoSQL-solutions-and-why
+* Mongo
+  * MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
+* MemoryGrids
+  * Hazelcast vs GridGain(Ignite)
+    * http://stackoverflow.com/questions/31932836/hazelcast-vs-ignite-benchmark
+    * https://dzone.com/articles/comparison-gridcloud-computing
+* PostresSQL
+  * PostgresSQL clustering wiki https://wiki.postgresql.org/wiki/Replication,_Clustering,_and_Connection_Pooling
+  * Postgres­-XC, GridSQL, Stado, StormDB, Postgres-XL
+  * pgbouncer + haproxy >> pgpool
+  * CitusDB https://www.citusdata.com/product/citus
+  * CitusDB production case https://blog.cloudflare.com/scaling-out-postgresql-for-cloudflare-analytics-using-citusdb/
+  * GreenPlum http://greenplum.org/gpdb-sandbox-tutorials/
+  * PostgreXL http://www.postgres-xl.org
+  * PostgreXl config example (RU) https://habrahabr.ru/post/253017/
 
-
-### Cluster:Management
+## Cluster:Management
 * Kubernetes http://kubernetes.io/docs/admin/resourcequota/
 * Swarm v. Fleet v. Kubernetes v. Mesos https://www.oreilly.com/ideas/swarm-v-fleet-v-kubernetes-v-mesos
 * Helix (API) http://helix.apache.org/
+* Spring-Cloud http://projects.spring.io/spring-cloud/, http://www.javaworld.com/article/2927920/cloud-computing/build-self-healing-distributed-systems-with-spring-cloud.html 
 
-### Cluster:InMemory Data Grid
-* Hazelcast vs GridGain(Ignite)
-  * http://stackoverflow.com/questions/31932836/hazelcast-vs-ignite-benchmark
-  * https://dzone.com/articles/comparison-gridcloud-computing
 
-### Cluster:Messaging
+
+## Cluster:Messaging
 * Kafka
   * Tutorial http://kafka.apache.org/documentation.html
   * Kafka Explained http://www.michael-noll.com/blog/2013/03/13/running-a-multi-broker-apache-kafka-cluster-on-a-single-node/
@@ -68,32 +84,21 @@
 * Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
 * Server Density - https://blog.serverdensity.com/server-alerts-a-step-by-step-look-behind-the-scenes/ , https://blog.serverdensity.com/replacing-rabbitmq-with-mongodb/
 
-### Cluster:Theory
-* Book#1 http://dataintensive.net
-* Book#2 Highload2014 (RU)
 
-### Cluser:Logs
+
+## Cluser:Logs
 * NXLOG or LogStash or Graylogs2
 * LogStash + ElasticSearch (+optionally Kibana)
 * Distributed Log Library https://github.com/jkff/greg
 * Parse Log & Visualize concurrent events http://jkff.info/software/timeplotters/
 
-### Cluster:Latency
+## Cluster:LowLatency
 * Everything You Know About Latency Is Wrong http://bravenewgeek.com/everything-you-know-about-latency-is-wrong/
 * "How NOT to Measure Latency" by Gil Tene  https://www.youtube.com/watch?v=lJ8ydIuPFeU&feature=youtu.be
+* Java Chronicle http://chronicle.software/products/chronicle-queue/
 
-### Mongo
-* MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
 
-### PostresSQL
-* PostgresSQL clustering wiki https://wiki.postgresql.org/wiki/Replication,_Clustering,_and_Connection_Pooling
-* Postgres­-XC, GridSQL, Stado, StormDB, Postgres-XL
-* pgbouncer + haproxy >> pgpool
-* CitusDB https://www.citusdata.com/product/citus
-* CitusDB production case https://blog.cloudflare.com/scaling-out-postgresql-for-cloudflare-analytics-using-citusdb/
-* GreenPlum http://greenplum.org/gpdb-sandbox-tutorials/
-* PostgreXL http://www.postgres-xl.org
-* PostgreXl config example (RU) https://habrahabr.ru/post/253017/
+
 
 
 ## Monitoring tools
