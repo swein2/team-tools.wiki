@@ -58,7 +58,7 @@
   * Postgres­-XC, GridSQL, Stado, StormDB, Postgres-XL
   * pgbouncer + haproxy >> pgpool
   * **CitusDB **https://www.citusdata.com/product/citus
-  * CitusDB production case https://blog.cloudflare.com/scaling-out-postgresql-for-cloudflare-analytics-using-citusdb/
+    * CitusDB production case https://blog.cloudflare.com/scaling-out-postgresql-for-cloudflare-analytics-using-citusdb/
   * GreenPlum http://greenplum.org/gpdb-sandbox-tutorials/
   * PostgreXL http://www.postgres-xl.org
   * PostgreXl config example (RU) https://habrahabr.ru/post/253017/
