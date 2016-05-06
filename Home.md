@@ -18,6 +18,7 @@
 * Good Big Data Stack http://mammothdata.com/stack/
 * Why Avoid NOSQL (RU) http://eax.me/avoid-nosql/
 * Big Data Intro https://habrahabr.ru/company/dca/blog/267361/, https://habrahabr.ru/company/dca/blog/268277/, https://habrahabr.ru/company/dca/blog/270453/, https://habrahabr.ru/company/dca/blog/280700/
+* Compare NoSQL DBs https://www.linkedin.com/pulse/real-comparison-nosql-databases-hbase-cassandra-mongodb-sahuб benchmark http://www.datastax.com/nosql-databases/benchmarks-cassandra-vs-mongodb-vs-Hbase
 
 ## BigData Systems
 * Redis
