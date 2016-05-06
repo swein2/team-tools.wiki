@@ -129,6 +129,7 @@
 * SQL Java lib http://jdbi.org/
 * JPA 2.1 Features http://www.thoughts-on-java.org/jpa-21-overview/
 * Spring Data http://docs.spring.io/spring-data/jpa/docs/current/reference/html/
+* UUIDs are bad https://rclayton.silvrback.com/do-you-really-need-a-uuid-guid
 
 ###GC Tuning
 * G1 & Parallel GC (RU) https://habrahabr.ru/post/269863/
