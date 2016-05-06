@@ -12,6 +12,7 @@
 ## BigData:Conceptions
 * Book#1 http://dataintensive.net
 * Book#2 Highload2014 (RU)
+* A book on distrubuted systems http://book.mixu.net/distsys/
 * Compare NoSQL DBs https://www.digitalocean.com/community/tutorials/a-comparison-of-nosql-database-management-systems-and-models
 * Compare NoSQL DBs http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis
 * Good Big Data Stack http://mammothdata.com/stack/
@@ -101,11 +102,6 @@
 
 
 
-## Monitoring tools
-* DripSat - good saas app monitoring https://dripstat.com/
-
-## Books
-* A book on distrubuted systems http://book.mixu.net/distsys/
 
 ## Git
 * Pro Git https://git-scm.com/book/en/v2
@@ -165,3 +161,4 @@
   * statsd
     * statsd https://github.com/etsy/statsd/blob/master/docs/metric_types.md
     * statsd java api http://blog.mirajavora.com/logging-custom-metrics-with-statsd/
+* DripSat - good saas app monitoring https://dripstat.com/
