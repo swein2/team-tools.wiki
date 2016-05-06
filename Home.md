@@ -17,6 +17,8 @@
 * Java Chronicle http://chronicle.software/products/chronicle-queue/
 * Spring-Cloud http://projects.spring.io/spring-cloud/, http://www.javaworld.com/article/2927920/cloud-computing/build-self-healing-distributed-systems-with-spring-cloud.html 
 * Redis Overflow to Disk Alternatives http://stackoverflow.com/questions/18447380/is-there-something-like-redis-db-but-not-limited-with-ram-size
+* Cassandra
+  * Node size https://www.quora.com/How-much-data-can-a-single-node-in-a-Cassandra-cluster-handle-Are-there-configuration-settings-to-set-the-data-size-limit-the-data-size-on-the-node
 * Spark
   * Making big data analytics in real-time http://www.slideshare.net/anhphuoc7/making-big-data-analytics-interactive-and-realtime-15513853
   * Parse Logs on Spark https://databricks.gitbooks.io/databricks-spark-reference-applications/content/logs_analyzer/chapter1/spark.html
