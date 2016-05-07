@@ -97,6 +97,11 @@
 * LogStash + ElasticSearch (+optionally Kibana)
 * Distributed Log Library https://github.com/jkff/greg
 * Parse Log & Visualize concurrent events http://jkff.info/software/timeplotters/
+* Comparison http://blog.takipi.com/the-7-log-management-tools-you-need-to-know/
+* graylog (OPENSOURCE) https://www.graylog.org/ 
+* logstash (OPENSOURCE) https://www.elastic.co/products/logstash
+* splunk http://www.splunk.com/
+* loggly https://www.loggly.com/
 
 ## Cluster:LowLatency
 * Everything You Know About Latency Is Wrong http://bravenewgeek.com/everything-you-know-about-latency-is-wrong/
