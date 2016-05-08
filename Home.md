@@ -1,4 +1,5 @@
 ## To-Watch
+* Linux guide (RU) https://vk.com/wall-54530371_68714
 
 ## Fun
 * Cloud containers https://habrahabr.ru/post/276539/
