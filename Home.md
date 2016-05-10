@@ -86,7 +86,8 @@
 * MongoDB as Message Queue  http://www.slideshare.net/mongodb/mongodb-as-message-queue
 * HornetQ http://hornetq.jboss.org/ , http://docs.jboss.org/hornetq/2.4.0.Final/docs/user-manual/html/index.html
 * Hermes, http api over Kafka+Zookeper+Graphite http://hermes-pubsub.readthedocs.io/en/latest/
-
+* RabbitMQ
+  * latency 300mks http://stackoverflow.com/questions/1919472/low-latency-large-scale-message-queuing
 ### Cluster:Use-Cases
 * Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
 * Server Density - https://blog.serverdensity.com/server-alerts-a-step-by-step-look-behind-the-scenes/ , https://blog.serverdensity.com/replacing-rabbitmq-with-mongodb/
