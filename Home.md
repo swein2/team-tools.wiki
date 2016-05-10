@@ -89,7 +89,9 @@
 * ZeroMQ 
   * book http://zguide.zeromq.org/page:all
   * java implementation https://github.com/zeromq/jeromq
-* Aeron HFT message system https://github.com/real-logic/Aeron
+* Aeron HFT message system: A replicated persistent log of messages,  Aeron fits is TCP, but with the option of reliable multicast delivery
+  * Site https://github.com/real-logic/Aeron
+  * Intro http://highscalability.com/blog/2014/11/17/aeron-do-we-really-need-another-messaging-system.html
 
 
 ### Cluster:Use-Cases
