@@ -66,13 +66,6 @@
   * PostgreXl config example (RU) https://habrahabr.ru/post/253017/
 * HP Vertica
 
-## Cluster:Management
-* Kubernetes http://kubernetes.io/docs/admin/resourcequota/
-* Swarm v. Fleet v. Kubernetes v. Mesos https://www.oreilly.com/ideas/swarm-v-fleet-v-kubernetes-v-mesos
-* Helix (API) http://helix.apache.org/
-* Spring-Cloud http://projects.spring.io/spring-cloud/, http://www.javaworld.com/article/2927920/cloud-computing/build-self-healing-distributed-systems-with-spring-cloud.html 
-
-
 
 ## Cluster:Messaging
 * Kafka
@@ -92,10 +85,16 @@
   * latency measurements https://www.rabbitmq.com/blog/2012/04/17/rabbitmq-performance-measurements-part-1/
 * ZeroMQ 
   * book http://zguide.zeromq.org/page:all
+  * java implementation https://github.com/zeromq/jeromq
 ### Cluster:Use-Cases
 * Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
 * Server Density - https://blog.serverdensity.com/server-alerts-a-step-by-step-look-behind-the-scenes/ , https://blog.serverdensity.com/replacing-rabbitmq-with-mongodb/
 
+## Cluster:Management
+* Kubernetes http://kubernetes.io/docs/admin/resourcequota/
+* Swarm v. Fleet v. Kubernetes v. Mesos https://www.oreilly.com/ideas/swarm-v-fleet-v-kubernetes-v-mesos
+* Helix (API) http://helix.apache.org/
+* Spring-Cloud http://projects.spring.io/spring-cloud/, http://www.javaworld.com/article/2927920/cloud-computing/build-self-healing-distributed-systems-with-spring-cloud.html 
 
 
 ## Cluser:Logs
