@@ -88,6 +88,8 @@
 * Hermes, http api over Kafka+Zookeper+Graphite http://hermes-pubsub.readthedocs.io/en/latest/
 * RabbitMQ
   * latency 300mks http://stackoverflow.com/questions/1919472/low-latency-large-scale-message-queuing
+  * latency measurements https://www.rabbitmq.com/blog/2012/04/17/rabbitmq-performance-measurements-part-1/
+
 ### Cluster:Use-Cases
 * Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
 * Server Density - https://blog.serverdensity.com/server-alerts-a-step-by-step-look-behind-the-scenes/ , https://blog.serverdensity.com/replacing-rabbitmq-with-mongodb/
