@@ -86,6 +86,8 @@
 * RabbitMQ - good ampq message broker written in erlang
   * latency 300mks http://stackoverflow.com/questions/1919472/low-latency-large-scale-message-queuing
   * latency measurements https://www.rabbitmq.com/blog/2012/04/17/rabbitmq-performance-measurements-part-1/
+  * Case https://blog.pivotal.io/labs/labs/synchronizing-1000s-mobile-phones-rabbitmq
+
 * ZeroMQ - Pub-Sub via Sockets
   * book http://zguide.zeromq.org/page:all
   * java implementation https://github.com/zeromq/jeromq
