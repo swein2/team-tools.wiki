@@ -10,6 +10,9 @@
 * Disruptor http://lmax-exchange.github.io/disruptor/
 * Why Linked List sux http://larshagencpp.github.io/blog/2016/05/01/a-cache-miss-is-not-a-cache-miss
 
+## BigData:Sites
+* http://highscalability.com/
+
 ## BigData:Conceptions
 * Book#1 http://dataintensive.net
 * Book#2 Highload2014 (RU)
@@ -86,6 +89,9 @@
 * ZeroMQ 
   * book http://zguide.zeromq.org/page:all
   * java implementation https://github.com/zeromq/jeromq
+* Aeron HFT message system https://github.com/real-logic/Aeron
+
+
 ### Cluster:Use-Cases
 * Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
 * Server Density - https://blog.serverdensity.com/server-alerts-a-step-by-step-look-behind-the-scenes/ , https://blog.serverdensity.com/replacing-rabbitmq-with-mongodb/
