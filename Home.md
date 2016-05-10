@@ -14,6 +14,7 @@
 * Book#1 http://dataintensive.net
 * Book#2 Highload2014 (RU)
 * A book on distrubuted systems http://book.mixu.net/distsys/
+* Distributed Systems (A zeromq book) http://zguide.zeromq.org/page:all
 * Awesome Big Data https://github.com/onurakpolat/awesome-bigdata/blob/master/README.md
 * Compare NoSQL DBs https://www.digitalocean.com/community/tutorials/a-comparison-of-nosql-database-management-systems-and-models
 * Compare NoSQL DBs http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis
@@ -89,7 +90,8 @@
 * RabbitMQ
   * latency 300mks http://stackoverflow.com/questions/1919472/low-latency-large-scale-message-queuing
   * latency measurements https://www.rabbitmq.com/blog/2012/04/17/rabbitmq-performance-measurements-part-1/
-
+* ZeroMQ 
+  * book http://zguide.zeromq.org/page:all
 ### Cluster:Use-Cases
 * Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
 * Server Density - https://blog.serverdensity.com/server-alerts-a-step-by-step-look-behind-the-scenes/ , https://blog.serverdensity.com/replacing-rabbitmq-with-mongodb/
