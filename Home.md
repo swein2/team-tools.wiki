@@ -171,6 +171,7 @@
 * JSON https://learnxinyminutes.com/docs/json/
 
 ##Rest & HTTP
+* REST API Best Practices & Design http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
 * RestEASY vs Jersey vs CXF http://dummywarhead.blogspot.ru/2014/12/performance-comparison-of-jax-rs-20.html
 * JAX-RS Performance comparison https://github.com/smallnest/Jax-RS-Performance-Comparison
 * Low latency http servlets http://blog.paralleluniverse.co/2016/03/30/http-server-benchmark/
