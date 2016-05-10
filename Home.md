@@ -83,16 +83,17 @@
 * MongoDB as Message Queue  http://www.slideshare.net/mongodb/mongodb-as-message-queue
 * HornetQ http://hornetq.jboss.org/ , http://docs.jboss.org/hornetq/2.4.0.Final/docs/user-manual/html/index.html
 * Hermes, http api over Kafka+Zookeper+Graphite http://hermes-pubsub.readthedocs.io/en/latest/
-* RabbitMQ
+* RabbitMQ - good ampq message broker written in erlang
   * latency 300mks http://stackoverflow.com/questions/1919472/low-latency-large-scale-message-queuing
   * latency measurements https://www.rabbitmq.com/blog/2012/04/17/rabbitmq-performance-measurements-part-1/
-* ZeroMQ 
+* ZeroMQ - Pub-Sub via Sockets
   * book http://zguide.zeromq.org/page:all
   * java implementation https://github.com/zeromq/jeromq
-* Aeron HFT message system: A replicated persistent log of messages,  Aeron fits is TCP, but with the option of reliable multicast delivery
+* Aeron HFT message system - a replicated persistent log of messages,  Aeron fits is TCP, but with the option of reliable multicast delivery
   * Site https://github.com/real-logic/Aeron
   * Intro http://highscalability.com/blog/2014/11/17/aeron-do-we-really-need-another-messaging-system.html
-
+* fast-cast - hp low latency reliable multicast messaging
+  * https://github.com/RuedigerMoeller/fast-cast
 
 ### Cluster:Use-Cases
 * Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
