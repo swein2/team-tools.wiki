@@ -1,5 +1,6 @@
 ## To-Watch
 * Linux guide (RU) https://vk.com/wall-54530371_68714
+* Devops: Site reliability engineering https://habrahabr.ru/company/piter/blog/281673/
 
 ## Fun
 * Cloud containers https://habrahabr.ru/post/276539/
