@@ -99,6 +99,9 @@
   * Intro http://highscalability.com/blog/2014/11/17/aeron-do-we-really-need-another-messaging-system.html
 * fast-cast - hp low latency reliable multicast messaging
   * https://github.com/RuedigerMoeller/fast-cast
+* Custom use-cases
+  * Message Queuing on a Large Scale: IMVUs stateful real-time message queue for chat and games http://www.slideshare.net/JonWatte/message-queuing-on-a-large-scale-imvus-stateful-realtime-message-queue
+
 
 ### Cluster:Use-Cases
 * Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
