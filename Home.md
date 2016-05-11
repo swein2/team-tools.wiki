@@ -55,6 +55,8 @@
 * Mongo
   * MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
 * MemoryGrids
+  * Hazelcast
+    * Slides https://speakerdeck.com/vikgamov/vsie-chto-vy-khotieli-znat-o-in-memory-data-grids-no-boialis-sprosit-moscow-jug
   * Hazelcast vs GridGain(Ignite)
     * http://stackoverflow.com/questions/31932836/hazelcast-vs-ignite-benchmark
     * https://dzone.com/articles/comparison-gridcloud-computing
