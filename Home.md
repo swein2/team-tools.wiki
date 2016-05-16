@@ -105,7 +105,7 @@
   * https://github.com/RuedigerMoeller/fast-cast
 * Custom use-cases
   * Message Queuing on a Large Scale: IMVUs stateful real-time message queue for chat and games http://www.slideshare.net/JonWatte/message-queuing-on-a-large-scale-imvus-stateful-realtime-message-queue
-
+* PubNub global scale realtime messaging for mobile & IoT https://www.pubnub.com/
 
 ### Cluster:Use-Cases
 * Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
