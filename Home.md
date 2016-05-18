@@ -54,6 +54,7 @@
   * vs Mongo (ads & large scale wins) http://stackoverflow.com/questions/25208914/has-anyone-worked-with-aerospike-how-does-it-compare-to-mongodb
   * vs Others (same) https://www.quora.com/Who-has-moved-to-Aerospike-from-other-NoSQL-solutions-and-why
   * Aerospike in IoT https://www.youtube.com/watch?v=-br6PoVuMW8
+  * Java Examples https://github.com/aerospike/aerospike-client-java/tree/master/examples
 * Mongo
   * MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
 * MemoryGrids
