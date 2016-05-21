@@ -200,6 +200,7 @@
 
 # Monitoring
 * graphite
+  * install guide https://anomaly.io/install-graphite-centos/
   * statsd
     * statsd https://github.com/etsy/statsd/blob/master/docs/metric_types.md
     * statsd java api http://blog.mirajavora.com/logging-custom-metrics-with-statsd/
