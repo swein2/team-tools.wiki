@@ -19,7 +19,9 @@
 * Book#2 Highload2014 (RU)
 * A book on distrubuted systems http://book.mixu.net/distsys/
 * Distributed Systems (A zeromq book) http://zguide.zeromq.org/page:all
-* Map-Reduce https://www.usenix.org/legacy/publications/library/proceedings/osdi04/tech/full_papers/dean/dean_html/
+* Map-Reduce 
+  * Google paper https://www.usenix.org/legacy/publications/library/proceedings/osdi04/tech/full_papers/dean/dean_html/
+  * Hadoop http://blog.matthewrathbone.com/2013/04/17/what-is-hadoop.html
 * Awesome Big Data https://github.com/onurakpolat/awesome-bigdata/blob/master/README.md
 * Compare NoSQL DBs https://www.digitalocean.com/community/tutorials/a-comparison-of-nosql-database-management-systems-and-models
 * Compare NoSQL DBs http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis
