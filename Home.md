@@ -57,6 +57,7 @@
   * Java Examples https://github.com/aerospike/aerospike-client-java/tree/master/examples
 * Mongo
   * MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
+  * Mongo consistency weakness https://aphyr.com/posts/322-call-me-maybe-mongodb-stale-reads
 * MemoryGrids
   *GridGain
     * Code Examples https://github.com/gridgain/gridgain-advanced-examples/tree/master/src/main/java/org/gridgain/examples
