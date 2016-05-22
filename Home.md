@@ -144,6 +144,7 @@
 
 ## Git
 * Pro Git https://git-scm.com/book/en/v2
+* Ry Git Book http://rypress.com/tutorials/git/index
 * Pretty Print http://stackoverflow.com/questions/1057564/pretty-git-branch-graphs
 * Git Flow explained http://nvie.com/posts/a-successful-git-branching-model/
 * GitHubFlow vs GitLabFlow vs GitFlow http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow/35915110#35915110
