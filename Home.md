@@ -27,6 +27,27 @@
 * Big Data Intro https://habrahabr.ru/company/dca/blog/267361/, https://habrahabr.ru/company/dca/blog/268277/, https://habrahabr.ru/company/dca/blog/270453/, https://habrahabr.ru/company/dca/blog/280700/
 * Compare NoSQL DBs https://www.linkedin.com/pulse/real-comparison-nosql-databases-hbase-cassandra-mongodb-sahuб benchmark http://www.datastax.com/nosql-databases/benchmarks-cassandra-vs-mongodb-vs-Hbase
 * Compare NoSQL DBs http://stackoverflow.com/questions/8987727/advantages-of-databases-like-greenplum-or-vertica-compared-to-mongodb-or-cassand
+* CAP theorem
+  * СР = согласованность данных, но без постоянной доступности при сетевой распределенности
+  * AP = доступность без согласованного состояния при сетевой распределенности
+  * CA = ?  произошел дисконнект и система потеряла доступность (пример систем?) EMC storage, 2 ноды шарят диск по оптике
+  * CAP explained https://codahale.com/you-cant-sacrifice-partition-tolerance/
+  * CAP explained https://www.quora.com/Whats-the-difference-between-CA-and-CP-systems-in-the-context-of-CAP-Consistency-Availability-and-Partition-Tolerance
+  * Забудьте САР теорему как более не актуальную https://habrahabr.ru/post/258145/
+  *  Linearizability versus Serializability http://www.bailis.org/blog/linearizability-versus-serializability/
+**Linearizability**: single-operation, single-object, real-time order, **Serializability**: multi-operation, multi-object, arbitrary total order
+  * Consistency -   Atomic, or linearizable, consistency is the condition expected by most web services today. Under this consistency guarantee, there must exist a total order on all operations such that each operation looks as if it were completed at a single instant. This is equivalent to requiring requests of the distributed shared memory to act as if they were executing on a single node, responding to operations one at a time.
+  * Availability - For a distributed system to be continuously available, every request received by a non-failing node in the system must result in a response. That is, any algorithm used by the service must eventually terminate … [When] qualified by the need for partition tolerance, this can be seen as a strong definition of availability: even when severe network failures occur, every request must terminate.
+  * Partition-tolerance - In order to model partition tolerance, the network will be allowed to lose arbitrarily many messages sent from one node to another. When a network is partitioned, all messages sent from nodes in one component of the partition to nodes in another component are lost. (And any pattern of message loss can be modeled as a temporary partition separating the communicating nodes at the exact instant the message is lost.)
+  * PACELC http://dbmsmusings.blogspot.ru/2010/04/problems-with-cap-and-yahoos-little.html
+I think the CAP theorem would be better stated as: In any distributed data store, there exists some non-total failure mode that means it must either sacrifice sequential consistency or 100% availability.  
+To me, CAP should really be PACELC --- if there is a partition (P) how does the system tradeoff between availability and consistency (A and C); else (E) when the system is running as normal in the absence of partitions, how does the system tradeoff between latency (L) and consistency (C)?
+i.e. P?(A|C):(L|C)
+For example, Amazon’s Dynamo (and related systems like Cassandra and SimpleDB) are PA/EL in PACELC --- upon a partition, they give up consistency for availability; and under normal operation they give up consistency for lower latency. Giving up C in both parts of PACELC makes the design simpler --- once the application is configured to be able to handle inconsistencies, it makes sense to give up consistency for both availability and lower latency.
+Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and will pay the availability and latency costs to achieve it.
+
+
+
 
 ## BigData Systems
 * Redis
@@ -208,7 +229,8 @@
     * statsd java api http://blog.mirajavora.com/logging-custom-metrics-with-statsd/
 * DripSat - good saas app monitoring https://dripstat.com/
 
-
+# Hashes
+* Best Hash Functions for password https://codahale.com/how-to-safely-store-a-password/
 
 # UI-templating
 * moqups.com
