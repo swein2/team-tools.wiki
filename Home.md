@@ -77,6 +77,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * vs Cassandra (RTB) http://www.slideshare.net/VolhaBanadyseva/tadas-pivorius-married-to-cassandra
   * vs Mongo (ads & large scale wins) http://stackoverflow.com/questions/25208914/has-anyone-worked-with-aerospike-how-does-it-compare-to-mongodb
   * vs Others (same) https://www.quora.com/Who-has-moved-to-Aerospike-from-other-NoSQL-solutions-and-why
+  * vs Redis https://hasgeek.tv/miniconf/2014-redis-miniconf/899-alternatives-to-redis-while-not-compromising-on-its-speed
   * Aerospike in IoT https://www.youtube.com/watch?v=-br6PoVuMW8
   * Java Examples https://github.com/aerospike/aerospike-client-java/tree/master/examples
 * Mongo
