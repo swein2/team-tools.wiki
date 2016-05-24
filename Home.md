@@ -5,6 +5,7 @@
 * http://jugnu-life.blogspot.com/2014/07/large-scale-real-time-bidding.html
 * https://cloud.google.com/solutions/real-time-bidder-solution-for-google-cloud-platform#managed_database_solution
 * http://www.adopsinsider.com/ad-exchanges/cookie-syncing/
+* http://www.adopsinsider.com/header-bidding/header-bidding-step-by-step/
 
 ## To-Watch
 * Linux guide (RU) https://vk.com/wall-54530371_68714
