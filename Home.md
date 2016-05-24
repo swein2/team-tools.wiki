@@ -113,6 +113,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * PostgreXL http://www.postgres-xl.org
   * PostgreXl config example (RU) https://habrahabr.ru/post/253017/
 * HP Vertica
+* MemSQL distributed in-memory sql with distirubted Joins http://www.memsql.com/features/
 
 
 ## Cluster:Messaging
