@@ -1,5 +1,6 @@
 ## RTB
 * http://tech.adroll.com/#
+* https://blog.thumbtack.net/everyone-wants-to-do-real-time-bidding/
 
 ## To-Watch
 * Linux guide (RU) https://vk.com/wall-54530371_68714
