@@ -2,6 +2,7 @@
 * http://tech.adroll.com/#
 * https://blog.thumbtack.net/everyone-wants-to-do-real-time-bidding/
 * https://aws.amazon.com/blogs/aws/real-time-ad-impression-bids-using-dynamodb/
+* http://jugnu-life.blogspot.com/2014/07/large-scale-real-time-bidding.html
 
 ## To-Watch
 * Linux guide (RU) https://vk.com/wall-54530371_68714
