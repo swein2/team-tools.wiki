@@ -102,8 +102,9 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
   * Mongo consistency weakness https://aphyr.com/posts/322-call-me-maybe-mongodb-stale-reads
 * MemoryGrids
-  *GridGain
+  * GridGain
     * DistributedMap https://apacheignite.readme.io/docs/data-grid
+    * Binary Objects (alter fields directly) http://apacheignite.gridgain.org/docs/binary-marshaller
     * Code Examples https://github.com/gridgain/gridgain-advanced-examples/tree/master/src/main/java/org/gridgain/examples
   * Apache Ignite Docs https://apacheignite.readme.io/docs/
   * Hazelcast
