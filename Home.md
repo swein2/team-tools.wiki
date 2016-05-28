@@ -126,11 +126,13 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * Tutorial http://kafka.apache.org/documentation.html
   * Kafka Explained http://www.michael-noll.com/blog/2013/03/13/running-a-multi-broker-apache-kafka-cluster-on-a-single-node/
   * Kafka + MQTT http://www.slideshare.net/kellogh/mqtt-kafka-33100776
+  * Kafka MQTT Plugin (check it!)
   * Partitioning 
     * http://stackoverflow.com/questions/18202986/kafka-partitioner-class-assign-message-to-partition-within-topic-using-key 
     * http://stackoverflow.com/questions/17205561/data-modeling-with-kafka-topics-and-partitions
     * http://kafka.apache.org/documentation.html#consumerconfigs see partition.assignment.strategy
   * Performance https://engineering.linkedin.com/kafka/benchmarking-apache-kafka-2-million-writes-second-three-cheap-machines
+  * Performance#2 http://kafka.apache.org/07/performance.html
   * Java Api tutorial http://www.confluent.io/blog/tutorial-getting-started-with-the-new-apache-kafka-0.9-consumer-client
 * MongoDB as Message Queue  http://www.slideshare.net/mongodb/mongodb-as-message-queue
 * HornetQ http://hornetq.jboss.org/ , http://docs.jboss.org/hornetq/2.4.0.Final/docs/user-manual/html/index.html
