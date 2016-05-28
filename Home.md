@@ -25,6 +25,7 @@
 * http://highscalability.com/
 
 ## BigData:Conceptions
+* Rendezvous hashing https://en.wikipedia.org/wiki/Rendezvous_hashing
 * Book#1 http://dataintensive.net
 * Book#2 Highload2014 (RU)
 * A book on distrubuted systems http://book.mixu.net/distsys/
