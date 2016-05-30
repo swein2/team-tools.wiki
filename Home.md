@@ -91,17 +91,6 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * Spark-Cassandra #3 http://www.slideshare.net/patrickmcfadin/apache-cassandra-apache-spark-for-time-series-data
 * BlinkDB for fast probability queries for TBs of data http://blinkdb.org/
 * Fast Distributed File System http://alluxio.org/documentation/v1.0.1/en/
-* Aerospike Key-Value low latency db http://www.aerospike.com/products/#products-community
-  * Aerospike (RTB) http://www.slideshare.net/AerospikeDB/aerospike-comparing-nosql-databases-for-rtb
-  * in RTB (bigger load) http://www.slideshare.net/VolhaBanadyseva/brian-bulkowski-aerospike?next_slideshow=1
-  * vs Cassandra (RTB) http://www.slideshare.net/VolhaBanadyseva/tadas-pivorius-married-to-cassandra
-  * vs Mongo (ads & large scale wins) http://stackoverflow.com/questions/25208914/has-anyone-worked-with-aerospike-how-does-it-compare-to-mongodb
-  * vs Others (same) https://www.quora.com/Who-has-moved-to-Aerospike-from-other-NoSQL-solutions-and-why
-  * vs Redis https://hasgeek.tv/miniconf/2014-redis-miniconf/899-alternatives-to-redis-while-not-compromising-on-its-speed
-  * vs Redis on amazon https://lynnlangit.com/2015/01/28/lessons-learned-benchmarking-nosql-on-the-aws-cloud-aerospikedb-and-redis/
-  * Aerospike in IoT https://www.youtube.com/watch?v=-br6PoVuMW8
-  * Perf Test https://cloudplatform.googleblog.com/2014/12/aerospike-hits-one-million-writes-Per-Second-with-just-50-Nodes-on-Google-Compute-Engine.html
-  * Java Examples https://github.com/aerospike/aerospike-client-java/tree/master/examples
 * Mongo
   * MongoDb at Yandex (RU) https://events.yandex.ru/lib/talks/1709/
   * Mongo consistency weakness https://aphyr.com/posts/322-call-me-maybe-mongodb-stale-reads
@@ -127,6 +116,19 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * PostgreXl config example (RU) https://habrahabr.ru/post/253017/
 * HP Vertica
 * MemSQL distributed in-memory sql with distirubted Joins http://www.memsql.com/features/
+* Couchbase
+  * 100+ Servers in Viber (moved from Mongo-Redis) http://www.computing.co.uk/ctg/news/2330148/viber-explains-why-it-ditched-mongodb-and-redis-in-favour-of-couchbase
+* Aerospike Key-Value low latency db http://www.aerospike.com/products/#products-community
+  * Aerospike (RTB) http://www.slideshare.net/AerospikeDB/aerospike-comparing-nosql-databases-for-rtb
+  * in RTB (bigger load) http://www.slideshare.net/VolhaBanadyseva/brian-bulkowski-aerospike?next_slideshow=1
+  * vs Cassandra (RTB) http://www.slideshare.net/VolhaBanadyseva/tadas-pivorius-married-to-cassandra
+  * vs Mongo (ads & large scale wins) http://stackoverflow.com/questions/25208914/has-anyone-worked-with-aerospike-how-does-it-compare-to-mongodb
+  * vs Others (same) https://www.quora.com/Who-has-moved-to-Aerospike-from-other-NoSQL-solutions-and-why
+  * vs Redis https://hasgeek.tv/miniconf/2014-redis-miniconf/899-alternatives-to-redis-while-not-compromising-on-its-speed
+  * vs Redis on amazon https://lynnlangit.com/2015/01/28/lessons-learned-benchmarking-nosql-on-the-aws-cloud-aerospikedb-and-redis/
+  * Aerospike in IoT https://www.youtube.com/watch?v=-br6PoVuMW8
+  * Perf Test https://cloudplatform.googleblog.com/2014/12/aerospike-hits-one-million-writes-Per-Second-with-just-50-Nodes-on-Google-Compute-Engine.html
+  * Java Examples https://github.com/aerospike/aerospike-client-java/tree/master/examples
 
 
 ## Cluster:Messaging
