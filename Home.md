@@ -45,6 +45,7 @@
 * Big Data Intro https://habrahabr.ru/company/dca/blog/267361/, https://habrahabr.ru/company/dca/blog/268277/, https://habrahabr.ru/company/dca/blog/270453/, https://habrahabr.ru/company/dca/blog/280700/
 * Compare NoSQL DBs https://www.linkedin.com/pulse/real-comparison-nosql-databases-hbase-cassandra-mongodb-sahuб benchmark http://www.datastax.com/nosql-databases/benchmarks-cassandra-vs-mongodb-vs-Hbase
 * Compare NoSQL DBs http://stackoverflow.com/questions/8987727/advantages-of-databases-like-greenplum-or-vertica-compared-to-mongodb-or-cassand
+* Why NoQSL is GOOD http://www.couchbase.com/nosql-resources/what-is-no-sql
 * CAP theorem
   * СР = согласованность данных, но без постоянной доступности при сетевой распределенности
   * AP = доступность без согласованного состояния при сетевой распределенности
