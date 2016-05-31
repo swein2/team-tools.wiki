@@ -29,6 +29,7 @@
 * Book#1 http://dataintensive.net
 * Book#2 Highload2014 (RU)
 * A book on distrubuted systems http://book.mixu.net/distsys/
+* Distributed systems (class program from aphyr) https://github.com/aphyr/distsys-class
 * Distributed Systems (A zeromq book) http://zguide.zeromq.org/page:all
 * Map-Reduce 
   * Google paper https://www.usenix.org/legacy/publications/library/proceedings/osdi04/tech/full_papers
