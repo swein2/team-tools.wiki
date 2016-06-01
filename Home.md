@@ -119,8 +119,6 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * PostgreXl config example (RU) https://habrahabr.ru/post/253017/
 * HP Vertica
 * MemSQL distributed in-memory sql with distirubted Joins http://www.memsql.com/features/
-* Couchbase
-  * 100+ Servers in Viber (moved from Mongo-Redis) http://www.computing.co.uk/ctg/news/2330148/viber-explains-why-it-ditched-mongodb-and-redis-in-favour-of-couchbase
 * Aerospike Key-Value low latency db http://www.aerospike.com/products/#products-community
   * Aerospike (RTB) http://www.slideshare.net/AerospikeDB/aerospike-comparing-nosql-databases-for-rtb
   * in RTB (bigger load) http://www.slideshare.net/VolhaBanadyseva/brian-bulkowski-aerospike?next_slideshow=1
@@ -132,7 +130,9 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * Aerospike in IoT https://www.youtube.com/watch?v=-br6PoVuMW8
   * Perf Test https://cloudplatform.googleblog.com/2014/12/aerospike-hits-one-million-writes-Per-Second-with-just-50-Nodes-on-Google-Compute-Engine.html
   * Java Examples https://github.com/aerospike/aerospike-client-java/tree/master/examples
-
+* Couchbase
+  * 100+ Servers in Viber (moved from Mongo-Redis) http://www.computing.co.uk/ctg/news/2330148/viber-explains-why-it-ditched-mongodb-and-redis-in-favour-of-couchbase
+  * Sample test with node failures https://forums.couchbase.com/t/one-node-crash-will-cause-several-minutes-failure-of-total-cluster/639/2
 
 ## Cluster:Messaging
 * Kafka
