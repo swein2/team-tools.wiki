@@ -136,6 +136,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * 100+ Servers in Viber (moved from Mongo-Redis) http://www.computing.co.uk/ctg/news/2330148/viber-explains-why-it-ditched-mongodb-and-redis-in-favour-of-couchbase
   * Sample test with node failures https://forums.couchbase.com/t/one-node-crash-will-cause-several-minutes-failure-of-total-cluster/639/2
   * Performance & Latency measurements http://www.slideshare.net/renatko/couchbase-performance-benchmarking
+  * Docs http://developer.couchbase.com/documentation-archive
 
 ## Cluster:Messaging
 * Kafka
