@@ -76,6 +76,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * Redis
   * Redis Overflow to Disk Alternatives http://stackoverflow.com/questions/18447380/is-there-something-like-redis-db-but-not-limited-with-ram-size
 * Cassandra
+  * Cassandra features in 5min (PPT) http://www.slideshare.net/patrickmcfadin/storing-time-series-data-with-apache-cassandra
   * Secondary Index Issues http://stackoverflow.com/questions/29692738/how-do-secondary-indexes-work-in-cassandra, http://www.wentnet.com/blog/?p=77
   * Node size https://www.quora.com/How-much-data-can-a-single-node-in-a-Cassandra-cluster-handle-Are-there-configuration-settings-to-set-the-data-size-limit-the-data-size-on-the-node
 * Spark
