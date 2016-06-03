@@ -8,6 +8,7 @@
 * http://www.adopsinsider.com/header-bidding/header-bidding-step-by-step/
 * http://www.slideshare.net/helenaedelson/leveraging-kafka-for-big-data-in-real-time-bidding-analytics-ml-campaign-management-for-globally-distributed-data-flows
 * http://www.adopsinsider.com/ad-serving/how-does-ad-serving-work/
+* http://www.adopsinsider.com/ad-ops-basics/what-are-ad-tags/
 
 ## To-Watch
 * Linux guide (RU) https://vk.com/wall-54530371_68714
