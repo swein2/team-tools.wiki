@@ -1,5 +1,7 @@
-## Elearing 
+## Elearing / Massive Open Online Course
 * Programming courses in Java,PHP,.. lots (RU)  https://geekbrains.ru/
+* https://ru.hexlet.io/courses
+* https://stepic.org/
 
 ## RTB
 * http://tech.adroll.com/#
