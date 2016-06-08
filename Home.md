@@ -284,3 +284,6 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 # UI-templating
 * moqups.com
 * balsamiq mockups
+
+# DB-design
+* Toad Data Modeller http://software.dell.com/products/toad-data-modeler/
