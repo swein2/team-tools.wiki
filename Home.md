@@ -145,6 +145,12 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * Performance & Latency measurements http://www.slideshare.net/renatko/couchbase-performance-benchmarking
   * Docs http://developer.couchbase.com/documentation-archive
 
+
+## Relational DBs
+* MySQL http://www.mysql.com/
+* MariaDB https://mariadb.com/
+* PostresSQL https://www.postgresql.org/
+
 ## Cluster:Messaging
 * Kafka
   * Tutorial http://kafka.apache.org/documentation.html
