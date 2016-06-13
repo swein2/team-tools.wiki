@@ -147,6 +147,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 
 
 ## Relational DBs
+* Table partitioning benefits http://dba.stackexchange.com/questions/62707/is-table-partitioning-improving-performance-is-it-worth-it
 * MySQL http://www.mysql.com/
 * MariaDB https://mariadb.com/
 * PostresSQL https://www.postgresql.org/
