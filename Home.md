@@ -85,6 +85,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * Redis
   * Redis Overflow to Disk Alternatives http://stackoverflow.com/questions/18447380/is-there-something-like-redis-db-but-not-limited-with-ram-size
 * Cassandra
+  * Cassandra book https://teddyma.gitbooks.io/learncassandra/content/
   * Cassandra features in 5min (PPT) http://www.slideshare.net/patrickmcfadin/storing-time-series-data-with-apache-cassandra
   * Best practices in data modelling http://www.ebaytechblog.com/2012/07/16/cassandra-data-modeling-best-practices-part-1/ http://www.datastax.com/dev/blog/basic-rules-of-cassandra-data-modeling
   * Secondary Index Issues http://stackoverflow.com/questions/29692738/how-do-secondary-indexes-work-in-cassandra, http://www.wentnet.com/blog/?p=77
