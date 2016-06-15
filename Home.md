@@ -75,7 +75,7 @@ To me, CAP should really be PACELC --- if there is a partition (P) how does the 
 i.e. P?(A|C):(L|C)
 For example, Amazon’s Dynamo (and related systems like Cassandra and SimpleDB) are PA/EL in PACELC --- upon a partition, they give up consistency for availability; and under normal operation they give up consistency for lower latency. Giving up C in both parts of PACELC makes the design simpler --- once the application is configured to be able to handle inconsistencies, it makes sense to give up consistency for both availability and lower latency.
 Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and will pay the availability and latency costs to achieve it.
-
+* Column databases (details explained) http://dbmsmusings.blogspot.ru/2010/03/distinguishing-two-major-types-of_29.html
 
 
 
