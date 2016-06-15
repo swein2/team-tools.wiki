@@ -145,6 +145,11 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * Sample test with node failures https://forums.couchbase.com/t/one-node-crash-will-cause-several-minutes-failure-of-total-cluster/639/2
   * Performance & Latency measurements http://www.slideshare.net/renatko/couchbase-performance-benchmarking
   * Docs http://developer.couchbase.com/documentation-archive
+* yandex clickhouse
+  * site https://clickhouse.yandex/
+  * github https://github.com/yandex/ClickHouse
+  * introduction https://habrahabr.ru/company/yandex/blog/303282/
+  * tutorial (RU) https://clickhouse.yandex/reference_ru.html
 
 
 ## Relational DBs
