@@ -193,6 +193,9 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * SAAS
   * PubNub - global scale realtime messaging for mobile & IoT https://www.pubnub.com/
   * Twilio - cloud messaging, video, and auth API https://www.twilio.com/
+* Elastic Search
+  * use-case https://habrahabr.ru/company/yandex/blog/303282/#comment_9657818
+
 
 ### Cluster:Use-Cases
 * Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
