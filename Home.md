@@ -124,7 +124,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * pgbouncer + haproxy >> pgpool
   * **CitusDB **https://www.citusdata.com/product/citus
     * CitusDB production case https://blog.cloudflare.com/scaling-out-postgresql-for-cloudflare-analytics-using-citusdb/
-  * GreenPlum http://greenplum.org/gpdb-sandbox-tutorials/
+  * GreenPlum http://greenplum.org/gpdb-sandbox-tutorials/ , https://habrahabr.ru/company/tcsbank/blog/267733/
   * PostgreXL http://www.postgres-xl.org
   * PostgreXl config example (RU) https://habrahabr.ru/post/253017/
 * HP Vertica
