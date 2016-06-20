@@ -299,6 +299,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 
 # DB-design
 * Toad Data Modeller http://software.dell.com/products/toad-data-modeler/
+* db partitioning benefits http://dba.stackexchange.com/questions/62707/is-table-partitioning-improving-performance-is-it-worth-it
 
 
 ##Java Frameworks
