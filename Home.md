@@ -244,10 +244,6 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 
 
 
-##Java Frameworks
-* All java frameworks & tools by type https://github.com/akullpp/awesome-java
-* Good java stack eplained https://dzone.com/articles/zlwell-written-java
-
 ###DB
 * SQL Java lib http://jdbi.org/
 * JPA 2.1 Features http://www.thoughts-on-java.org/jpa-21-overview/
@@ -303,3 +299,12 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 
 # DB-design
 * Toad Data Modeller http://software.dell.com/products/toad-data-modeler/
+
+
+##Java Frameworks
+* All java frameworks & tools by type https://github.com/akullpp/awesome-java
+* Good java stack eplained https://dzone.com/articles/zlwell-written-java
+* ByteCode
+  * http://bytebuddy.net/
+  * JavaAssist 
+
