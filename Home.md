@@ -269,9 +269,12 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * JSON https://learnxinyminutes.com/docs/json/
 
 ##Rest & HTTP
+* Fast
+  * HTTP servers performance https://www.techempower.com/benchmarks/#section=data-r12&hw=peak&test=plaintext
+  * JAX-RS Performance comparison https://github.com/smallnest/Jax-RS-Performance-Comparison
+  * rapidoid http://www.rapidoid.org/documentation.html
 * REST API Best Practices & Design http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
 * RestEASY vs Jersey vs CXF http://dummywarhead.blogspot.ru/2014/12/performance-comparison-of-jax-rs-20.html
-* JAX-RS Performance comparison https://github.com/smallnest/Jax-RS-Performance-Comparison
 * Low latency http servlets http://blog.paralleluniverse.co/2016/03/30/http-server-benchmark/
 * transport: tomcat, jetty
 * jax-rs impl: cxf, jersey, resteasy
