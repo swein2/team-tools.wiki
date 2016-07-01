@@ -145,6 +145,22 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * Sample test with node failures https://forums.couchbase.com/t/one-node-crash-will-cause-several-minutes-failure-of-total-cluster/639/2
   * Performance & Latency measurements http://www.slideshare.net/renatko/couchbase-performance-benchmarking
   * Docs http://developer.couchbase.com/documentation-archive
+  * java sdk http://blog.couchbase.com/javasdk-2.2-dp#odm
+  * Webinar - Moving from MySQL to Couchbase http://www.slideshare.net/Couchbase/moving-from-mysql-to-couchbase
+  * global secondary index http://www.couchbase.com/nosql-resources/presentations/introducing-global-secondary-  
+  * indexing-new-high-performance-indexing-with-couchbase-server-4.0.html
+  * spring data support https://github.com/spring-projects/spring-data-couchbase
+  * Implement Sub-document API in memcached https://issues.couchbase.com/browse/MB-13645
+  * Sub-Document java api http://blog.couchbase.com/2016/february/subdocument-couchbase-java-sdk
+  * limitations (key size etc) http://developer.couchbase.com/documentation/server/current/clustersetup/server-setup.html
+  * indexes http://www.slideshare.net/Couchbase/connect-best-practicesindexing
+  * top 10 ops things http://blog.couchbase.com/top-10-things-ops-sys-admin-must-know-about-couchbase
+  * expiration http://developer.couchbase.com/documentation/server/current/developer-guide/expiry.html
+  * strong consistency on index update http://stackoverflow.com/questions/23754467/achieve-a-strong-consistent-view
+  * n1ql http://www.couchbase.com/nosql-resources/presentations/tuning-query-performance-with-n1ql-in-couchbase-server-4.0.html
+  * forums https://forums.couchbase.com/
+  * couchbase vs mongo http://stackoverflow.com/questions/34774685/mongodb-vs-couchbase-performance-on-single-node
+
 * yandex clickhouse
   * site https://clickhouse.yandex/
   * github https://github.com/yandex/ClickHouse
