@@ -164,7 +164,8 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * yandex clickhouse
   * site https://clickhouse.yandex/
   * github https://github.com/yandex/ClickHouse
-  * introduction https://habrahabr.ru/company/yandex/blog/303282/
+  * intro (2015) https://habrahabr.ru/company/yandex/blog/273305/
+  * introduction full (2016) https://habrahabr.ru/company/yandex/blog/303282/
   * tutorial (RU) https://clickhouse.yandex/reference_ru.html
 
 
