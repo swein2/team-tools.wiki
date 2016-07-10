@@ -3,6 +3,10 @@
 * https://ru.hexlet.io/courses
 * https://stepic.org/
 
+## Interview & Training 
+* https://leetcode.com/
+* https://hackerrank.com
+
 ## RTB
 * http://tech.adroll.com/#
 * https://blog.thumbtack.net/everyone-wants-to-do-real-time-bidding/
