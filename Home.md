@@ -3,10 +3,6 @@
 * https://ru.hexlet.io/courses
 * https://stepic.org/
 
-## Interview & Training 
-* https://leetcode.com/
-* https://hackerrank.com
-
 ## RTB
 * http://tech.adroll.com/#
 * https://blog.thumbtack.net/everyone-wants-to-do-real-time-bidding/
@@ -333,3 +329,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * http://bytebuddy.net/
   * JavaAssist 
 
+## Interview & Training 
+* https://leetcode.com/
+* https://hackerrank.com
+* Amazon interview (RU) https://habrahabr.ru/post/305340/
