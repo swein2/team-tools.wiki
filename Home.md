@@ -305,6 +305,9 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * REST Documentation generator
   * Carte https://github.com/Wiredcraft/carte , ex: http://wiredcraft.com/carte/
   * Swagger https://github.com/swagger-api/swagger-core/wiki/Swagger-Core-JAX-RS-Project-Setup-1.5.X
+* Undertow http://undertow.io/
+  * docs http://undertow.io/undertow-docs/undertow-docs-1.3.0/index.html
+  * example with jaxrs http://www.thedevpiece.com/building-microservices-undertow-cdi-jaxrs/
 
 # Monitoring
 * graphite
