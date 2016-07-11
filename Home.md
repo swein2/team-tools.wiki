@@ -1,28 +1,3 @@
-## Elearing / Massive Open Online Course
-* Programming courses in Java,PHP,.. lots (RU)  https://geekbrains.ru/
-* https://ru.hexlet.io/courses
-* https://stepic.org/
-
-## RTB
-* http://tech.adroll.com/#
-* https://blog.thumbtack.net/everyone-wants-to-do-real-time-bidding/
-* https://aws.amazon.com/blogs/aws/real-time-ad-impression-bids-using-dynamodb/
-* http://jugnu-life.blogspot.com/2014/07/large-scale-real-time-bidding.html
-* https://cloud.google.com/solutions/real-time-bidder-solution-for-google-cloud-platform#managed_database_solution
-* http://www.adopsinsider.com/ad-exchanges/cookie-syncing/
-* http://www.adopsinsider.com/header-bidding/header-bidding-step-by-step/
-* http://www.slideshare.net/helenaedelson/leveraging-kafka-for-big-data-in-real-time-bidding-analytics-ml-campaign-management-for-globally-distributed-data-flows
-* http://www.adopsinsider.com/ad-serving/how-does-ad-serving-work/
-* http://www.adopsinsider.com/ad-ops-basics/what-are-ad-tags/
-
-## To-Watch
-* Linux guide (RU) https://vk.com/wall-54530371_68714
-* Devops: Site reliability engineering https://habrahabr.ru/company/piter/blog/281673/
-
-## Fun
-* Cloud containers https://habrahabr.ru/post/276539/
-* Docker https://zwischenzugs.wordpress.com/2016/04/12/hitler-uses-docker-annotated/
-
 ## Software Engineering:Conceptions
 * Event sourcing http://martinfowler.com/eaaDev/EventSourcing.html
 * Disruptor http://lmax-exchange.github.io/disruptor/
@@ -340,3 +315,28 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * https://leetcode.com/
 * https://hackerrank.com
 * Amazon interview (RU) https://habrahabr.ru/post/305340/
+
+## Elearing / Massive Open Online Course
+* Programming courses in Java,PHP,.. lots (RU)  https://geekbrains.ru/
+* https://ru.hexlet.io/courses
+* https://stepic.org/
+
+## RTB
+* http://tech.adroll.com/#
+* https://blog.thumbtack.net/everyone-wants-to-do-real-time-bidding/
+* https://aws.amazon.com/blogs/aws/real-time-ad-impression-bids-using-dynamodb/
+* http://jugnu-life.blogspot.com/2014/07/large-scale-real-time-bidding.html
+* https://cloud.google.com/solutions/real-time-bidder-solution-for-google-cloud-platform#managed_database_solution
+* http://www.adopsinsider.com/ad-exchanges/cookie-syncing/
+* http://www.adopsinsider.com/header-bidding/header-bidding-step-by-step/
+* http://www.slideshare.net/helenaedelson/leveraging-kafka-for-big-data-in-real-time-bidding-analytics-ml-campaign-management-for-globally-distributed-data-flows
+* http://www.adopsinsider.com/ad-serving/how-does-ad-serving-work/
+* http://www.adopsinsider.com/ad-ops-basics/what-are-ad-tags/
+
+## To-Watch
+* Linux guide (RU) https://vk.com/wall-54530371_68714
+* Devops: Site reliability engineering https://habrahabr.ru/company/piter/blog/281673/
+
+## Fun
+* Cloud containers https://habrahabr.ru/post/276539/
+* Docker https://zwischenzugs.wordpress.com/2016/04/12/hitler-uses-docker-annotated/
