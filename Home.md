@@ -122,6 +122,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * PostgresSQL clustering wiki https://wiki.postgresql.org/wiki/Replication,_Clustering,_and_Connection_Pooling
   * Postgres­-XC, GridSQL, Stado, StormDB, Postgres-XL
   * pgbouncer + haproxy >> pgpool
+  * Optimize for testing http://stackoverflow.com/questions/9407442/optimise-postgresql-for-fast-testing/9407940#9407940
   * **CitusDB **https://www.citusdata.com/product/citus
     * CitusDB production case https://blog.cloudflare.com/scaling-out-postgresql-for-cloudflare-analytics-using-citusdb/
   * GreenPlum http://greenplum.org/gpdb-sandbox-tutorials/ , https://habrahabr.ru/company/tcsbank/blog/267733/
