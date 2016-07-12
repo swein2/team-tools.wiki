@@ -240,11 +240,14 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 
 
 
-###DB
+## Relational DB
 * SQL Java lib http://jdbi.org/
 * JPA 2.1 Features http://www.thoughts-on-java.org/jpa-21-overview/
 * Spring Data http://docs.spring.io/spring-data/jpa/docs/current/reference/html/
 * UUIDs are bad https://rclayton.silvrback.com/do-you-really-need-a-uuid-guid
+* Flyway schema migration tool https://flywaydb.org/getstarted/how
+* Toad Data Modeller http://software.dell.com/products/toad-data-modeler/
+* db partitioning benefits http://dba.stackexchange.com/questions/62707/is-table-partitioning-improving-performance-is-it-worth-it
 
 ###GC Tuning
 * G1 & Parallel GC (RU) https://habrahabr.ru/post/269863/
@@ -298,10 +301,6 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 # UI-templating
 * moqups.com
 * balsamiq mockups
-
-# DB-design
-* Toad Data Modeller http://software.dell.com/products/toad-data-modeler/
-* db partitioning benefits http://dba.stackexchange.com/questions/62707/is-table-partitioning-improving-performance-is-it-worth-it
 
 
 ##Java Frameworks
