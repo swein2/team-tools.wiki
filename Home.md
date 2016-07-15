@@ -137,6 +137,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * n1ql http://www.couchbase.com/nosql-resources/presentations/tuning-query-performance-with-n1ql-in-couchbase-server-4.0.html
   * forums https://forums.couchbase.com/
   * couchbase vs mongo http://stackoverflow.com/questions/34774685/mongodb-vs-couchbase-performance-on-single-node
+  * N1QL tutorial http://query.pub.couchbase.com/tutorial/#7
 
 * yandex clickhouse
   * site https://clickhouse.yandex/
