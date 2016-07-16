@@ -340,3 +340,6 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 ## Fun
 * Cloud containers https://habrahabr.ru/post/276539/
 * Docker https://zwischenzugs.wordpress.com/2016/04/12/hitler-uses-docker-annotated/
+
+## Machine Learning
+* http://vk.com/wall-54530371_78353
