@@ -94,16 +94,9 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * Hazelcast vs GridGain(Ignite)
     * http://stackoverflow.com/questions/31932836/hazelcast-vs-ignite-benchmark
     * https://dzone.com/articles/comparison-gridcloud-computing
-* PostresSQL
-  * PostgresSQL clustering wiki https://wiki.postgresql.org/wiki/Replication,_Clustering,_and_Connection_Pooling
-  * Postgres­-XC, GridSQL, Stado, StormDB, Postgres-XL
-  * pgbouncer + haproxy >> pgpool
-  * Optimize for testing http://stackoverflow.com/questions/9407442/optimise-postgresql-for-fast-testing/9407940#9407940
-  * **CitusDB **https://www.citusdata.com/product/citus
+* Postgres + CitusDB https://www.citusdata.com/product/citus
     * CitusDB production case https://blog.cloudflare.com/scaling-out-postgresql-for-cloudflare-analytics-using-citusdb/
-  * GreenPlum http://greenplum.org/gpdb-sandbox-tutorials/ , https://habrahabr.ru/company/tcsbank/blog/267733/
-  * PostgreXL http://www.postgres-xl.org
-  * PostgreXl config example (RU) https://habrahabr.ru/post/253017/
+* Postgres + GreenPlum http://greenplum.org/gpdb-sandbox-tutorials/ , https://habrahabr.ru/company/tcsbank/blog/267733/
 * HP Vertica
 * MemSQL distributed in-memory sql with distirubted Joins http://www.memsql.com/features/
 * Aerospike Key-Value low latency db http://www.aerospike.com/products/#products-community
@@ -249,6 +242,15 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * Flyway schema migration tool https://flywaydb.org/getstarted/how
 * Toad Data Modeller http://software.dell.com/products/toad-data-modeler/
 * db partitioning benefits http://dba.stackexchange.com/questions/62707/is-table-partitioning-improving-performance-is-it-worth-it
+* PostresSQL
+  * PostgresSQL clustering wiki https://wiki.postgresql.org/wiki/Replication,_Clustering,_and_Connection_Pooling
+  * Postgres­-XC, GridSQL, Stado, StormDB, Postgres-XL
+  * pgbouncer + haproxy >> pgpool
+  * Optimize for testing http://stackoverflow.com/questions/9407442/optimise-postgresql-for-fast-testing/9407940#9407940
+  * DataTypes https://www.postgresql.org/docs/9.3/static/datatype.html
+  * PostgreXL http://www.postgres-xl.org
+  * PostgreXl config example (RU) https://habrahabr.ru/post/253017/
+
 
 ###GC Tuning
 * G1 & Parallel GC (RU) https://habrahabr.ru/post/269863/
