@@ -141,13 +141,6 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * column db intro (RU) http://ruhighload.com/post/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%BE%D1%87%D0%BD%D1%8B%D0%B5+%D0%B1%D0%B0%D0%B7%D1%8B+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85
 
 
-## Relational DBs
-* Table partitioning benefits http://dba.stackexchange.com/questions/62707/is-table-partitioning-improving-performance-is-it-worth-it
-* Composite Primary Keys http://stackoverflow.com/questions/3048154/indexes-and-multi-column-primary-keys
-* MySQL http://www.mysql.com/
-* MariaDB https://mariadb.com/
-* PostresSQL https://www.postgresql.org/
-
 ## Cluster:Messaging
 * Kafka
   * Tutorial http://kafka.apache.org/documentation.html
@@ -232,24 +225,6 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * How to Deploy Software https://zachholman.com/posts/deploying-software
 
 
-
-
-## Relational DB
-* SQL Java lib http://jdbi.org/
-* JPA 2.1 Features http://www.thoughts-on-java.org/jpa-21-overview/
-* Spring Data http://docs.spring.io/spring-data/jpa/docs/current/reference/html/
-* UUIDs are bad https://rclayton.silvrback.com/do-you-really-need-a-uuid-guid
-* Flyway schema migration tool https://flywaydb.org/getstarted/how
-* Toad Data Modeller http://software.dell.com/products/toad-data-modeler/
-* db partitioning benefits http://dba.stackexchange.com/questions/62707/is-table-partitioning-improving-performance-is-it-worth-it
-* PostresSQL
-  * PostgresSQL clustering wiki https://wiki.postgresql.org/wiki/Replication,_Clustering,_and_Connection_Pooling
-  * Postgres­-XC, GridSQL, Stado, StormDB, Postgres-XL
-  * pgbouncer + haproxy >> pgpool
-  * Optimize for testing http://stackoverflow.com/questions/9407442/optimise-postgresql-for-fast-testing/9407940#9407940
-  * DataTypes https://www.postgresql.org/docs/9.3/static/datatype.html
-  * PostgreXL http://www.postgres-xl.org
-  * PostgreXl config example (RU) https://habrahabr.ru/post/253017/
 
 
 ###GC Tuning
@@ -345,3 +320,24 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 
 ## Machine Learning
 * http://vk.com/wall-54530371_78353
+
+## Relational DB
+* Table partitioning benefits http://dba.stackexchange.com/questions/62707/is-table-partitioning-improving-performance-is-it-worth-it
+* Composite Primary Keys http://stackoverflow.com/questions/3048154/indexes-and-multi-column-primary-keys
+* MySQL http://www.mysql.com/
+* MariaDB https://mariadb.com/
+* SQL Java lib http://jdbi.org/
+* JPA 2.1 Features http://www.thoughts-on-java.org/jpa-21-overview/
+* Spring Data http://docs.spring.io/spring-data/jpa/docs/current/reference/html/
+* UUIDs are bad https://rclayton.silvrback.com/do-you-really-need-a-uuid-guid
+* Flyway schema migration tool https://flywaydb.org/getstarted/how
+* Toad Data Modeller http://software.dell.com/products/toad-data-modeler/
+* db partitioning benefits http://dba.stackexchange.com/questions/62707/is-table-partitioning-improving-performance-is-it-worth-it
+* PostresSQL https://www.postgresql.org/
+  * PostgresSQL clustering wiki https://wiki.postgresql.org/wiki/Replication,_Clustering,_and_Connection_Pooling
+  * Postgres­-XC, GridSQL, Stado, StormDB, Postgres-XL
+  * pgbouncer + haproxy >> pgpool
+  * Optimize for testing http://stackoverflow.com/questions/9407442/optimise-postgresql-for-fast-testing/9407940#9407940
+  * DataTypes https://www.postgresql.org/docs/9.3/static/datatype.html
+  * PostgreXL http://www.postgres-xl.org
+  * PostgreXl config example (RU) https://habrahabr.ru/post/253017/
