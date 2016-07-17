@@ -319,7 +319,8 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * Docker https://zwischenzugs.wordpress.com/2016/04/12/hitler-uses-docker-annotated/
 
 ## Machine Learning
-* http://vk.com/wall-54530371_78353
+* Краткий курс (Computer Science Center) http://vk.com/wall-54530371_78353
+* Полный курс (ШАД) https://www.youtube.com/playlist?list=PLJOzdkh8T5kp99tGTEFjH_b9zqEQiiBtC
 
 ## Relational DB
 * Table partitioning benefits http://dba.stackexchange.com/questions/62707/is-table-partitioning-improving-performance-is-it-worth-it
