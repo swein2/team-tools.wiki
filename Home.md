@@ -334,6 +334,8 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * Flyway schema migration tool https://flywaydb.org/getstarted/how
 * Toad Data Modeller http://software.dell.com/products/toad-data-modeler/
 * db partitioning benefits http://dba.stackexchange.com/questions/62707/is-table-partitioning-improving-performance-is-it-worth-it
+* JDBC 
+  * Hikari connection pool https://brettwooldridge.github.io/HikariCP/
 * PostresSQL https://www.postgresql.org/
   * PostgresSQL clustering wiki https://wiki.postgresql.org/wiki/Replication,_Clustering,_and_Connection_Pooling
   * Postgres­-XC, GridSQL, Stado, StormDB, Postgres-XL
