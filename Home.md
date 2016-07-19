@@ -131,6 +131,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * forums https://forums.couchbase.com/
   * couchbase vs mongo http://stackoverflow.com/questions/34774685/mongodb-vs-couchbase-performance-on-single-node
   * N1QL tutorial http://query.pub.couchbase.com/tutorial/#7
+  * Community VS Enterprise http://developer.couchbase.com/documentation/server/4.5/introduction/editions.html
 
 * yandex clickhouse
   * site https://clickhouse.yandex/
