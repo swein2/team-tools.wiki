@@ -211,16 +211,6 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 
 
 
-
-
-## Git
-* Pro Git https://git-scm.com/book/en/v2
-* Ry Git Book http://rypress.com/tutorials/git/index
-* Pretty Print http://stackoverflow.com/questions/1057564/pretty-git-branch-graphs
-* Git Flow explained http://nvie.com/posts/a-successful-git-branching-model/
-* GitHubFlow vs GitLabFlow vs GitFlow http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow/35915110#35915110
- * Git Flow is harmful https://habrahabr.ru/company/at_consulting/blog/283326/
-
 ## Process
 * [Software Release Management For Small Teams](https://www.toptal.com/devops/guide-release-management-for-small-teams?utm_source=toptal&utm_medium=user&utm_campaign=blog_box&utm_content=lateral#remote-developer-job)
 * How to Deploy Software https://zachholman.com/posts/deploying-software
@@ -345,3 +335,16 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * DataTypes https://www.postgresql.org/docs/9.3/static/datatype.html
   * PostgreXL http://www.postgres-xl.org
   * PostgreXl config example (RU) https://habrahabr.ru/post/253017/
+
+
+
+
+## Git
+* Pro Git https://git-scm.com/book/en/v2
+* Ry Git Book http://rypress.com/tutorials/git/index
+* Pretty Print http://stackoverflow.com/questions/1057564/pretty-git-branch-graphs
+* Git Flow explained http://nvie.com/posts/a-successful-git-branching-model/
+* GitHubFlow vs GitLabFlow vs GitFlow http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow/35915110#35915110
+ * Git Flow is harmful https://habrahabr.ru/company/at_consulting/blog/283326/
+* Git Installation
+  * https://git-for-windows.github.io/
