@@ -340,14 +340,15 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 
 
 ## Git
-* Pro Git https://git-scm.com/book/en/v2
-* Ry Git Book http://rypress.com/tutorials/git/index
-* Pretty Print http://stackoverflow.com/questions/1057564/pretty-git-branch-graphs
-* Git Flow explained http://nvie.com/posts/a-successful-git-branching-model/
-* GitHubFlow vs GitLabFlow vs GitFlow http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow/35915110#35915110
- * Git Flow is harmful https://habrahabr.ru/company/at_consulting/blog/283326/
+* BOOKS
+  * Pro Git https://git-scm.com/book/en/v2
+  * Ry Git Book http://rypress.com/tutorials/git/index
+* Git GUI clients for windows
+  * https://www.sourcetreeapp.com/
+  * https://www.gitkraken.com/
+  * https://tortoisegit.org/
 * Git Installation For Windows
-  * install git for windows https://git-for-windows.github.io/  ( this one is good too https://tortoisegit.org/ )
+  * install git for windows https://git-for-windows.github.io/
   * install private key (use OPENSSH KEYS ONLY)
     * register public key on the server
     * copy private key to file %HOME%\.ssh\id_rsa
@@ -358,3 +359,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * @see 
     http://serverfault.com/questions/194567/how-do-i-tell-git-for-windows-where-to-find-my-private-rsa-key/198614#198614
     http://guides.beanstalkapp.com/version-control/git-on-windows.html
+* Pretty Print http://stackoverflow.com/questions/1057564/pretty-git-branch-graphs
+* Git Flow explained http://nvie.com/posts/a-successful-git-branching-model/
+* GitHubFlow vs GitLabFlow vs GitFlow http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow/35915110#35915110
+* Git Flow is harmful https://habrahabr.ru/company/at_consulting/blog/283326/
