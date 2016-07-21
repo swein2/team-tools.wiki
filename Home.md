@@ -348,3 +348,4 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
  * Git Flow is harmful https://habrahabr.ru/company/at_consulting/blog/283326/
 * Git Installation
   * https://git-for-windows.github.io/
+  * http://guides.beanstalkapp.com/version-control/git-on-windows.html
