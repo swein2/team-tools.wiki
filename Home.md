@@ -348,7 +348,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
  * Git Flow is harmful https://habrahabr.ru/company/at_consulting/blog/283326/
 * Git Installation For Windows
   * install git for windows https://git-for-windows.github.io/  ( this one is good too https://tortoisegit.org/ )
-  * install private key
+  * install private key (use OPENSSH KEYS ONLY)
     * register public key on the server
     * copy private key to file %HOME%\.ssh\id_rsa
     * open git bash, run to check the key: ssh git@redmine.in -p 56777
