@@ -346,6 +346,15 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * Git Flow explained http://nvie.com/posts/a-successful-git-branching-model/
 * GitHubFlow vs GitLabFlow vs GitFlow http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow/35915110#35915110
  * Git Flow is harmful https://habrahabr.ru/company/at_consulting/blog/283326/
-* Git Installation
-  * https://git-for-windows.github.io/
-  * http://guides.beanstalkapp.com/version-control/git-on-windows.html
+* Git Installation For Windows
+  * install git for windows https://git-for-windows.github.io/  ( this one is good too https://tortoisegit.org/ )
+  * install private key
+    * register public key on the server
+    * copy private key to file %HOME%\.ssh\id_rsa
+    * open git bash, run to check the key: ssh git@redmine.in -p 56777
+  * cache password: edit %git%\etc\bash.bashrc, add these lines
+    eval `ssh-agent`
+    ssh-add
+  * @see 
+    http://serverfault.com/questions/194567/how-do-i-tell-git-for-windows-where-to-find-my-private-rsa-key/198614#198614
+    http://guides.beanstalkapp.com/version-control/git-on-windows.html
