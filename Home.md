@@ -344,6 +344,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * BOOKS
   * Pro Git https://git-scm.com/book/en/v2
   * Ry Git Book http://rypress.com/tutorials/git/index
+  * interactive cheatsheet http://ndpsoftware.com/git-cheatsheet.html
 * Git GUI clients for windows
   * https://www.sourcetreeapp.com/
   * https://www.gitkraken.com/
