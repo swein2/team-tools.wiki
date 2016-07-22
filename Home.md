@@ -336,9 +336,11 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * DataTypes https://www.postgresql.org/docs/9.3/static/datatype.html
   * PostgreXL http://www.postgres-xl.org
   * PostgreXl config example (RU) https://habrahabr.ru/post/253017/
-
-
-
+* mysql 
+  * distributed transactions https://www.percona.com/live/mysql-conference-2013/sites/default/files/slides/XA_final.pdf
+  * multi-master https://www.percona.com/live/mysql-conference-2013/sites/default/files/slides/mysql-multi-master-state-of-art-2013-04-24_0.pdf
+  * multi-master http://www.slideshare.net/datacharmer/state-of-the-art-of-mysql-replication-and-clustering
+  * multi-master  http://www.slideshare.net/isotopp/mysql-replication-topologies-and-architectures?next_slideshow=1
 
 ## Git
 * BOOKS
@@ -373,3 +375,9 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * spring lifecycle#2 org.springframework.orm.jpa.JpaTransactionManager#setBeanFactory
 * fixes
   * spring add interface breaks autowired (@EnableTransactionManagement(mode= AdviceMode.ASPECTJ)) http://stackoverflow.com/questions/24904269/implementing-beannameaware-breaks-autowired
+
+
+# DevOps
+* capistrano
+  * docs http://capistranorb.com/#
+  * docs https://github.com/capistrano/capistrano/blob/master/README.md
