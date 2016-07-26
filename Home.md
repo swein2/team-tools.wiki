@@ -238,6 +238,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * JSON https://learnxinyminutes.com/docs/json/
 
 ##Rest & HTTP
+* URI Builder library https://github.com/damnhandy/Handy-URI-Templates
 * Fast
   * HTTP servers performance https://www.techempower.com/benchmarks/#section=data-r12&hw=peak&test=plaintext
   * JAX-RS Performance comparison https://github.com/smallnest/Jax-RS-Performance-Comparison
