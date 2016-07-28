@@ -238,6 +238,9 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * JSON https://learnxinyminutes.com/docs/json/
 
 ##Rest & HTTP
+* Undertow http://undertow.io/
+  * docs http://undertow.io/undertow-docs/undertow-docs-1.3.0/
+  * variables http://undertow.io/undertow-docs/undertow-docs-1.3.0/predicates-attributes-handlers.html
 * URI Builder library https://github.com/damnhandy/Handy-URI-Templates
 * Fast
   * HTTP servers performance https://www.techempower.com/benchmarks/#section=data-r12&hw=peak&test=plaintext
