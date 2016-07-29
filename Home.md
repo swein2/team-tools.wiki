@@ -373,7 +373,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * GitHubFlow vs GitLabFlow vs GitFlow http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow/35915110#35915110
 * Git Flow is harmful https://habrahabr.ru/company/at_consulting/blog/283326/
 
-# Spring
+## Spring
 * spring boot starter https://start.spring.io/
 * spring bean lifecycle phases http://tech-tauk.blogspot.ru/2010/11/spring-bean-life-cycle-phases.html
 * spring lifecycle#2 org.springframework.orm.jpa.JpaTransactionManager#setBeanFactory
@@ -381,7 +381,10 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * spring add interface breaks autowired (@EnableTransactionManagement(mode= AdviceMode.ASPECTJ)) http://stackoverflow.com/questions/24904269/implementing-beannameaware-breaks-autowired
 
 
-# DevOps
+## DevOps
 * capistrano
   * docs http://capistranorb.com/#
   * docs https://github.com/capistrano/capistrano/blob/master/README.md
+
+## Java:Coding
+  * Optional https://github.com/google/guava/wiki/UsingAndAvoidingNullExplained
