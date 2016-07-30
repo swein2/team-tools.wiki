@@ -391,3 +391,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 
 ## Java:Coding
   * Optional https://github.com/google/guava/wiki/UsingAndAvoidingNullExplained
+
+
+## Code-Examples
+  * http://www.programcreek.com
