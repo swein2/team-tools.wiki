@@ -375,7 +375,9 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 
 ## Spring
 * spring boot starter https://start.spring.io/
-* spring boot web http://www.baeldung.com/spring-boot-application-configuration
+* spring boot web 
+  * http://www.baeldung.com/spring-boot-application-configuration
+  * with vaadin https://spring.io/guides/gs/crud-with-vaadin/
 * spring bean lifecycle phases http://tech-tauk.blogspot.ru/2010/11/spring-bean-life-cycle-phases.html
 * spring lifecycle#2 org.springframework.orm.jpa.JpaTransactionManager#setBeanFactory
 * fixes
