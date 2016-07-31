@@ -372,7 +372,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * Git Flow explained http://nvie.com/posts/a-successful-git-branching-model/
 * GitHubFlow vs GitLabFlow vs GitFlow http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow/35915110#35915110
 * Git Flow is harmful https://habrahabr.ru/company/at_consulting/blog/283326/
-
+* GibHub tricks (RU) https://habrahabr.ru/company/2gis/blog/306166/
 ## Spring
 * spring boot starter https://start.spring.io/
 * spring boot web 
