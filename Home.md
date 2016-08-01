@@ -1,3 +1,15 @@
+## Spring
+* spring boot starter https://start.spring.io/
+* spring boot web 
+  * http://www.baeldung.com/spring-boot-application-configuration
+  * with vaadin https://spring.io/guides/gs/crud-with-vaadin/
+* spring bean lifecycle phases http://tech-tauk.blogspot.ru/2010/11/spring-bean-life-cycle-phases.html
+* spring lifecycle#2 org.springframework.orm.jpa.JpaTransactionManager#setBeanFactory
+* fixes
+  * spring add interface breaks autowired (@EnableTransactionManagement(mode= AdviceMode.ASPECTJ)) http://stackoverflow.com/questions/24904269/implementing-beannameaware-breaks-autowired
+* spring boot tutorial http://docs.spring.io/spring-boot/docs/current/reference/html/
+
+
 ## Software Engineering:Conceptions
 * Event sourcing http://martinfowler.com/eaaDev/EventSourcing.html
 * Disruptor http://lmax-exchange.github.io/disruptor/
@@ -373,16 +385,6 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 * GitHubFlow vs GitLabFlow vs GitFlow http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow/35915110#35915110
 * Git Flow is harmful https://habrahabr.ru/company/at_consulting/blog/283326/
 * GibHub tricks (RU) https://habrahabr.ru/company/2gis/blog/306166/
-## Spring
-* spring boot starter https://start.spring.io/
-* spring boot web 
-  * http://www.baeldung.com/spring-boot-application-configuration
-  * with vaadin https://spring.io/guides/gs/crud-with-vaadin/
-* spring bean lifecycle phases http://tech-tauk.blogspot.ru/2010/11/spring-bean-life-cycle-phases.html
-* spring lifecycle#2 org.springframework.orm.jpa.JpaTransactionManager#setBeanFactory
-* fixes
-  * spring add interface breaks autowired (@EnableTransactionManagement(mode= AdviceMode.ASPECTJ)) http://stackoverflow.com/questions/24904269/implementing-beannameaware-breaks-autowired
-
 
 ## DevOps
 * capistrano
