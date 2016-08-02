@@ -393,7 +393,9 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 
 ## Java:Coding
   * Optional https://github.com/google/guava/wiki/UsingAndAvoidingNullExplained
-
+  * JMM
+    * (RU) http://www.javaspecialist.ru/2011/06/java-memory-model.html
 
 ## Code-Examples
   * http://www.programcreek.com
+
