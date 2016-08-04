@@ -403,5 +403,6 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 ## AI
   * Deep Learning intro (RU) https://geektimes.ru/company/mailru/blog/278326/
 
-
+## Web
+  * Browser Optimizations for content prefetch https://www.igvita.com/posa/high-performance-networking-in-google-chrome/
 
