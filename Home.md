@@ -399,3 +399,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 ## Code-Examples
   * http://www.programcreek.com
 
+
+
+## AI
+  * Deep Learning intro (RU) https://geektimes.ru/company/mailru/blog/278326/
