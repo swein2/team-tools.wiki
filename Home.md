@@ -329,7 +329,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 ## Machine Learning
 * Краткий курс (Computer Science Center) http://vk.com/wall-54530371_78353
 * Полный курс (ШАД) https://www.youtube.com/playlist?list=PLJOzdkh8T5kp99tGTEFjH_b9zqEQiiBtC
-
+* Deep Learning https://habrahabr.ru/company/surfingbird/blog/307204/
 ## Relational DB
 * Table partitioning benefits http://dba.stackexchange.com/questions/62707/is-table-partitioning-improving-performance-is-it-worth-it
 * Composite Primary Keys http://stackoverflow.com/questions/3048154/indexes-and-multi-column-primary-keys
