@@ -1,3 +1,5 @@
+Make it run, make it right, make it fast.
+
 ## Spring
 * spring boot starter https://start.spring.io/
 * spring boot web 
