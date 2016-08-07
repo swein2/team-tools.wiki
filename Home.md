@@ -1,5 +1,9 @@
 Make it run, make it right, make it fast.
 
+## Code-Examples
+  * http://www.programcreek.com
+  * https://samebug.io/
+
 ## Spring
 * spring boot starter https://start.spring.io/
 * spring boot web 
@@ -399,8 +403,6 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
     * (RU) http://www.javaspecialist.ru/2011/06/java-memory-model.html
   * Microbenchmarks https://groups.google.com/forum/#!msg/mechanical-sympathy/m4opvy4xq3U/7lY8x8SvHgwJ
 
-## Code-Examples
-  * http://www.programcreek.com
 
 ## AI
   * Deep Learning intro (RU) https://geektimes.ru/company/mailru/blog/278326/
