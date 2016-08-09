@@ -14,6 +14,7 @@ Make it run, make it right, make it fast.
 * fixes
   * spring add interface breaks autowired (@EnableTransactionManagement(mode= AdviceMode.ASPECTJ)) http://stackoverflow.com/questions/24904269/implementing-beannameaware-breaks-autowired
 * spring boot tutorial http://docs.spring.io/spring-boot/docs/current/reference/html/
+* spring better application events https://spring.io/blog/2015/02/11/better-application-events-in-spring-framework-4-2
 
 
 ## Software Engineering:Conceptions
