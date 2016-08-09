@@ -136,3 +136,65 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * tutorial (RU) https://clickhouse.yandex/reference_ru.html
   * column db intro (RU) http://ruhighload.com/post/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%BE%D1%87%D0%BD%D1%8B%D0%B5+%D0%B1%D0%B0%D0%B7%D1%8B+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85
   * podcast on clickhouse future https://www.searchengines.ru/podkast-clickhouse.html
+
+
+## Cluster:Messaging
+* Kafka
+  * Tutorial http://kafka.apache.org/documentation.html
+  * Kafka Explained http://www.michael-noll.com/blog/2013/03/13/running-a-multi-broker-apache-kafka-cluster-on-a-single-node/
+  * Kafka + MQTT http://www.slideshare.net/kellogh/mqtt-kafka-33100776
+  * Kafka MQTT Plugin (check it!)
+  * Partitioning 
+    * http://stackoverflow.com/questions/18202986/kafka-partitioner-class-assign-message-to-partition-within-topic-using-key 
+    * http://stackoverflow.com/questions/17205561/data-modeling-with-kafka-topics-and-partitions
+    * http://kafka.apache.org/documentation.html#consumerconfigs see partition.assignment.strategy
+  * Performance https://engineering.linkedin.com/kafka/benchmarking-apache-kafka-2-million-writes-second-three-cheap-machines
+  * Performance#2 http://kafka.apache.org/07/performance.html
+  * Java Api tutorial http://www.confluent.io/blog/tutorial-getting-started-with-the-new-apache-kafka-0.9-consumer-client
+* MongoDB as Message Queue  http://www.slideshare.net/mongodb/mongodb-as-message-queue
+* HornetQ http://hornetq.jboss.org/ , http://docs.jboss.org/hornetq/2.4.0.Final/docs/user-manual/html/index.html
+* Hermes, http api over Kafka+Zookeper+Graphite http://hermes-pubsub.readthedocs.io/en/latest/
+* RabbitMQ - good ampq message broker written in erlang
+  * latency 300mks http://stackoverflow.com/questions/1919472/low-latency-large-scale-message-queuing
+  * latency measurements https://www.rabbitmq.com/blog/2012/04/17/rabbitmq-performance-measurements-part-1/
+  * Case https://blog.pivotal.io/labs/labs/synchronizing-1000s-mobile-phones-rabbitmq
+  * Case http://www.highload.ru/2015/abstracts/1879.html
+  * sharding https://github.com/rabbitmq/rabbitmq-sharding
+* ZeroMQ - Pub-Sub via Sockets
+  * book http://zguide.zeromq.org/page:all
+  * java implementation https://github.com/zeromq/jeromq
+* Aeron HFT message system - a replicated persistent log of messages,  Aeron fits is TCP, but with the option of reliable multicast delivery
+  * Site https://github.com/real-logic/Aeron
+  * Intro http://highscalability.com/blog/2014/11/17/aeron-do-we-really-need-another-messaging-system.html
+* fast-cast - hp low latency reliable multicast messaging
+  * https://github.com/RuedigerMoeller/fast-cast
+* Custom use-cases
+  * Message Queuing on a Large Scale: IMVUs stateful real-time message queue for chat and games http://www.slideshare.net/JonWatte/message-queuing-on-a-large-scale-imvus-stateful-realtime-message-queue
+* SAAS
+  * PubNub - global scale realtime messaging for mobile & IoT https://www.pubnub.com/
+  * Twilio - cloud messaging, video, and auth API https://www.twilio.com/
+* Elastic Search
+  * use-case https://habrahabr.ru/company/yandex/blog/303282/#comment_9657818
+
+
+### Cluster:Use-Cases
+* Linked In - No single point of failure systems https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
+* Server Density - https://blog.serverdensity.com/server-alerts-a-step-by-step-look-behind-the-scenes/ , https://blog.serverdensity.com/replacing-rabbitmq-with-mongodb/
+
+## Cluster:Management
+* Kubernetes http://kubernetes.io/docs/admin/resourcequota/
+* Swarm v. Fleet v. Kubernetes v. Mesos https://www.oreilly.com/ideas/swarm-v-fleet-v-kubernetes-v-mesos
+* Helix (API) http://helix.apache.org/
+* Spring-Cloud http://projects.spring.io/spring-cloud/, http://www.javaworld.com/article/2927920/cloud-computing/build-self-healing-distributed-systems-with-spring-cloud.html 
+
+
+## Cluser:Logs
+* NXLOG or LogStash or Graylogs2
+* LogStash + ElasticSearch (+optionally Kibana)
+* Distributed Log Library https://github.com/jkff/greg
+* Parse Log & Visualize concurrent events http://jkff.info/software/timeplotters/
+* Comparison http://blog.takipi.com/the-7-log-management-tools-you-need-to-know/
+* graylog (OPENSOURCE) https://www.graylog.org/ 
+* logstash (OPENSOURCE) https://www.elastic.co/products/logstash
+* splunk http://www.splunk.com/
+* loggly https://www.loggly.com/
