@@ -1,0 +1,1 @@
+Install jdk8 from Oracle http://askubuntu.com/a/574263
