@@ -1,8 +1,8 @@
-Ubuntu
+# Ubuntu
 * Install jdk8 from Oracle https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-get-on-ubuntu-16-04
 
 
-## Git
+# Git
 * BOOKS
   * Pro Git (EN) https://git-scm.com/book/en/v2 (RU) https://git-scm.com/book/ru/v2/
   * Ry Git Book http://rypress.com/tutorials/git/index
