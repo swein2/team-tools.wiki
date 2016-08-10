@@ -1,6 +1,9 @@
 # Ubuntu
 * Install jdk8 from Oracle https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-get-on-ubuntu-16-04
-* hdd performance sudo hdparm -Tt /dev/sda1
+* hdd performance 
+  sudo hdparm -Tt /dev/sda1
+* open port
+   nc -l 10080
 
 
 # Git
