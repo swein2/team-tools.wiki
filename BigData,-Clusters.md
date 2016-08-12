@@ -136,6 +136,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * tutorial (RU) https://clickhouse.yandex/reference_ru.html
   * column db intro (RU) http://ruhighload.com/post/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%BE%D1%87%D0%BD%D1%8B%D0%B5+%D0%B1%D0%B0%D0%B7%D1%8B+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85
   * podcast on clickhouse future https://www.searchengines.ru/podkast-clickhouse.html
+  * full text search POC using clickhouse (RU) https://habrahabr.ru/post/304602/
 
 
 ## Cluster:Messaging
