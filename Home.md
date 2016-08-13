@@ -153,6 +153,9 @@ Make it run, make it right, make it fast.
     * (RU) http://www.javaspecialist.ru/2011/06/java-memory-model.html
   * Microbenchmarks https://groups.google.com/forum/#!msg/mechanical-sympathy/m4opvy4xq3U/7lY8x8SvHgwJ
   * java 8 time api https://gist.github.com/mscharhag/9195718
+  * code generation
+    * java assist http://tapestryjava.blogspot.ru/2006/09/javassist-vs-every-other-bytecode.html
+    * janino
 
 ## AI
   * Deep Learning intro (RU) https://geektimes.ru/company/mailru/blog/278326/
