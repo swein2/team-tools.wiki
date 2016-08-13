@@ -16,6 +16,7 @@ Make it run, make it right, make it fast.
 * spring boot tutorial http://docs.spring.io/spring-boot/docs/current/reference/html/
 * spring better application events https://spring.io/blog/2015/02/11/better-application-events-in-spring-framework-4-2
 * spring boot properties https://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html
+* spring boot example projects https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples
 
 
 ## Software Engineering:Conceptions
