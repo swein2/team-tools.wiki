@@ -6,7 +6,9 @@
 * open port
 
     > nc -l 10080
+* show file systems
 
+    > df -T
 
 # Git
 * BOOKS
