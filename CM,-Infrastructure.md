@@ -10,6 +10,10 @@
 
     > df -T
 
+# other
+ * graylog2 https://habrahabr.ru/post/282974/ 
+ * graylog2 https://habrahabr.ru/post/132116/
+
 # Git
 * BOOKS
   * Git Guide http://think-like-a-git.net/sections/graphs-and-git.html
