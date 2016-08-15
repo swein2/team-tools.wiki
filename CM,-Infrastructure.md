@@ -15,6 +15,7 @@
 # other
  * graylog2 https://habrahabr.ru/post/282974/ 
  * graylog2 https://habrahabr.ru/post/132116/
+ * sentry https://github.com/getsentry/sentry
 
 # Git
 * BOOKS
