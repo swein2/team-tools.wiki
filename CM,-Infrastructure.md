@@ -10,6 +10,8 @@
 
     > df -T
 
+* Linux videos https://www.youtube.com/user/itsemaev/videos
+
 # other
  * graylog2 https://habrahabr.ru/post/282974/ 
  * graylog2 https://habrahabr.ru/post/132116/
