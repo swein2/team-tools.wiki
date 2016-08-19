@@ -24,6 +24,7 @@
   * Ry Git Book http://rypress.com/tutorials/git/index
   * git cheat sheet (RU) https://medium.com/@ABatickaya/%D1%88%D0%BF%D0%B0%D1%80%D0%B3%D0%B0%D0%BB%D0%BA%D0%B0-%D0%BF%D0%BE-git-55eeea487676#.emdis2exj
   * interactive cheatsheet http://ndpsoftware.com/git-cheatsheet.html
+  * Visual Git Intro !!! https://marklodato.github.io/visual-git-guide/index-ru.html
 * Git GUI clients for windows
   * https://www.sourcetreeapp.com/
   * https://www.gitkraken.com/
