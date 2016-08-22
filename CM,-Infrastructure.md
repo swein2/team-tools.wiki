@@ -9,7 +9,7 @@
 * show file systems
 
     > df -T
-
+* change lang http://askubuntu.com/questions/133318/how-do-i-change-the-language-via-a-terminal
 * Linux videos https://www.youtube.com/user/itsemaev/videos
 
 # other
