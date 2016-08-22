@@ -10,6 +10,9 @@
 
     > df -T
 * change lang http://askubuntu.com/questions/133318/how-do-i-change-the-language-via-a-terminal
+* pub key auth 
+  * http://askubuntu.com/questions/306798/trying-to-do-ssh-authentication-with-key-files-server-refused-our-key
+  * https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2
 * Linux videos https://www.youtube.com/user/itsemaev/videos
 
 # other
