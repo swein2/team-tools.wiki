@@ -13,6 +13,7 @@
 * pub key auth 
   * http://askubuntu.com/questions/306798/trying-to-do-ssh-authentication-with-key-files-server-refused-our-key
   * https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2
+  * http://superuser.com/questions/211174/how-can-i-save-my-passphrase-for-an-ssh-server-in-putty
 * Linux videos https://www.youtube.com/user/itsemaev/videos
 
 # other
