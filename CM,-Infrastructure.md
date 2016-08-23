@@ -1,5 +1,8 @@
 # Ubuntu
-* Install jdk8 from Oracle https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-get-on-ubuntu-16-04
+* Install jdk8 from Oracle 
+
+https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-get-on-ubuntu-16-04
+
 * hdd performance 
 ```
 sudo hdparm -Tt /dev/sda1
@@ -17,7 +20,9 @@ df -T
 tail -f debug.log
 ```
 * broken ascii art via putty
+
 http://superuser.com/questions/735269/why-does-yast-now-show-lines-as-lqqqqqqqqqqqqqqq
+
 * port forwarding
 ```
 sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to 1080
