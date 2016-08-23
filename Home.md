@@ -18,7 +18,7 @@ Make it run, make it right, make it fast.
 * spring boot properties https://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html
 * spring boot example projects https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples
 * spring proxy mode http://stackoverflow.com/questions/15568112/using-proxy-target-class-true-with-spring-beans
-
+* spring boot + logback http://stackoverflow.com/questions/21723324/dlogback-configurationfile-logback-xml-ignored-when-running-spring-boot
 
 ## Software Engineering:Conceptions
 * Event sourcing http://martinfowler.com/eaaDev/EventSourcing.html
