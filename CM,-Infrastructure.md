@@ -16,6 +16,19 @@ df -T
 ```
 tail -f debug.log
 ```
+* broken ascii art via putty
+http://superuser.com/questions/735269/why-does-yast-now-show-lines-as-lqqqqqqqqqqqqqqq
+* port forwarding
+```
+sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to 1080
+sudo iptables-save
+```
+* top-like commands
+```
+sudo apt-get install iptraf
+sudo apt-get install iftop
+sudo apt-get install iotop
+```
 
 * change lang http://askubuntu.com/questions/133318/how-do-i-change-the-language-via-a-terminal
 * pub key auth 
