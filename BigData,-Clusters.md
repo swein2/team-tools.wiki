@@ -2,6 +2,7 @@
 ## BigData:Sites
 * http://highscalability.com/
 * http://ruhighload.com/
+* db rankings http://db-engines.com/en/ranking 
 
 ## BigData:Conceptions
 * Rendezvous hashing https://en.wikipedia.org/wiki/Rendezvous_hashing
