@@ -160,6 +160,10 @@ Make it run, make it right, make it fast.
     * java assist http://tapestryjava.blogspot.ru/2006/09/javassist-vs-every-other-bytecode.html
     * janino
 
+## Java:Concurrency
+  * JMM https://habrahabr.ru/post/133981/
+  * Memory barriers (in general) http://scrutator.me/post/2015/05/16/memory_barriers.aspx
+
 ## AI
   * Deep Learning intro (RU) https://geektimes.ru/company/mailru/blog/278326/
 
