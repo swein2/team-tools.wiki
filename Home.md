@@ -163,6 +163,7 @@ Make it run, make it right, make it fast.
 ## Java:Concurrency
   * JMM https://habrahabr.ru/post/133981/
   * Memory barriers (in general) http://scrutator.me/post/2015/05/16/memory_barriers.aspx
+  * Publish via final http://stackoverflow.com/questions/22565155/cheapest-way-of-establishing-happens-before-with-non-final-field
 
 ## AI
   * Deep Learning intro (RU) https://geektimes.ru/company/mailru/blog/278326/
