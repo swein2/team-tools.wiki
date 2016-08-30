@@ -171,4 +171,5 @@ Make it run, make it right, make it fast.
 ## Web
   * Browser Optimizations for content prefetch https://www.igvita.com/posa/high-performance-networking-in-google-chrome/
   * http caching http://webmasters.stackexchange.com/questions/79664/earliest-browsers-that-support-if-modified-since-or-if-none-match-headers
+  * Selenium web driver https://comaqa.gitbooks.io/selenium-webdriver-lectures/content/webdriver_intro/osnovnie_metodi_selenium_webdriver_api.html
 
