@@ -5,6 +5,7 @@
   * JS Fatique https://segment.com/blog/the-deep-roots-of-js-fatigue/
   * JS Fatique https://medium.com/@ericclemmons/javascript-fatigue-48d4011b6fc4#.s0o1tusx1
   * Good Intro. I am Java developer who wants to learn Node.js and AngularJS. How should I start to learn them?. https://www.quora.com/I-am-Java-developer-who-wants-to-learn-Node-js-and-AngularJS-How-should-I-start-to-learn-them
+  * Выбираем стек js библиотек на 12 месяцев https://habrahabr.ru/post/308782/
 
 ## html + css + js dictionaries & specs
   * intro to html + css + js (RU) https://habrahabr.ru/post/275729/
