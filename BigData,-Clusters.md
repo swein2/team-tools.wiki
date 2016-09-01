@@ -177,6 +177,8 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * Twilio - cloud messaging, video, and auth API https://www.twilio.com/
 * Elastic Search
   * use-case https://habrahabr.ru/company/yandex/blog/303282/#comment_9657818
+* Tarantool
+  * Intro https://habrahabr.ru/company/bitrix/blog/309000/
 
 
 ### Cluster:Use-Cases
