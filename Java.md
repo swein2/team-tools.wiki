@@ -13,6 +13,7 @@
 * spring boot example projects https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples
 * spring proxy mode http://stackoverflow.com/questions/15568112/using-proxy-target-class-true-with-spring-beans
 * spring boot + logback http://stackoverflow.com/questions/21723324/dlogback-configurationfile-logback-xml-ignored-when-running-spring-boot
+* spring boot + shell runner http://docs.spring.io/spring-boot/docs/current/reference/html/deployment-install.html
 
 ## LowLatency
 * Everything You Know About Latency Is Wrong http://bravenewgeek.com/everything-you-know-about-latency-is-wrong/
