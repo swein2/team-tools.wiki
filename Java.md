@@ -64,6 +64,7 @@
 * ByteCode
   * http://bytebuddy.net/
   * JavaAssist 
+* RxJava (RU) https://habrahabr.ru/post/309154/
 
 ## Java:Coding
   * Optional https://github.com/google/guava/wiki/UsingAndAvoidingNullExplained
