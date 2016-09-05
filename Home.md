@@ -14,12 +14,6 @@ Make it run, make it right, make it fast.
 * [Software Release Management For Small Teams](https://www.toptal.com/devops/guide-release-management-for-small-teams?utm_source=toptal&utm_medium=user&utm_campaign=blog_box&utm_content=lateral#remote-developer-job)
 * How to Deploy Software https://zachholman.com/posts/deploying-software
 
-###Networking
-* Nice & fast cryo-over-tcp library https://github.com/EsotericSoftware/kryonet
-* JVM Serializers https://github.com/eishay/jvm-serializers/wiki
-* Odnoklassniki RPC https://github.com/odnoklassniki/one-nio/wiki
-* Shared Memory Sockets https://github.com/pcdv/jocket
-
 ##Markdown
 * Markdown reference https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
