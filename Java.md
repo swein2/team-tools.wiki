@@ -90,3 +90,6 @@
 * JVM Serializers https://github.com/eishay/jvm-serializers/wiki
 * Odnoklassniki RPC https://github.com/odnoklassniki/one-nio/wiki
 * Shared Memory Sockets https://github.com/pcdv/jocket
+
+## Compression
+* http://facebook.github.io/zstd/
