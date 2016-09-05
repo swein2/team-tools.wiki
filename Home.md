@@ -42,9 +42,6 @@ Make it run, make it right, make it fast.
 
 
 
-###GC Tuning
-* G1 & Parallel GC (RU) https://habrahabr.ru/post/269863/
-
 ###Networking
 * Nice & fast cryo-over-tcp library https://github.com/EsotericSoftware/kryonet
 * JVM Serializers https://github.com/eishay/jvm-serializers/wiki
