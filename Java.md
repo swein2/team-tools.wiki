@@ -28,6 +28,7 @@
 * gc log analyzers
   * http://fasterj.com/tools/gcloganalysers.shtml
   * http://gceasy.io/
+* java object layout http://openjdk.java.net/projects/code-tools/jol/
 
 ###Java Distributed 
 * Coordination & communication for a cluster node http://atomix.io/
