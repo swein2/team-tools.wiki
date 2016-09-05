@@ -84,3 +84,9 @@
   * Memory barriers (in general) http://scrutator.me/post/2015/05/16/memory_barriers.aspx
   * Publish via final http://stackoverflow.com/questions/22565155/cheapest-way-of-establishing-happens-before-with-non-final-field
   * Context switch time on Linux http://blog.tsunanet.net/2010/11/how-long-does-it-take-to-make-context.html
+
+###Networking
+* Nice & fast cryo-over-tcp library https://github.com/EsotericSoftware/kryonet
+* JVM Serializers https://github.com/eishay/jvm-serializers/wiki
+* Odnoklassniki RPC https://github.com/odnoklassniki/one-nio/wiki
+* Shared Memory Sockets https://github.com/pcdv/jocket
