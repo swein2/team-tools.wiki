@@ -19,9 +19,13 @@
 * "How NOT to Measure Latency" by Gil Tene  https://www.youtube.com/watch?v=lJ8ydIuPFeU&feature=youtu.be
 * Java Chronicle http://chronicle.software/products/chronicle-queue/
 
-###GC Tuning
+## Jvm & GC Tuning
 * G1 & Parallel GC (RU) https://habrahabr.ru/post/269863/
 * G1 vs Paralles GC comparison (RU) https://habrahabr.ru/company/getintent/blog/302910/
+* jvm options http://q-redux.blogspot.ru/2011/01/inspecting-hotspot-jvm-options.html
+* jvm options http://javarevisited.blogspot.ru/2011/11/hotspot-jvm-options-java-examples.html
+* gc tuning http://www.oracle.com/technetwork/java/javase/gc-tuning-6-140523.html
+
 
 ###Java Distributed 
 * Coordination & communication for a cluster node http://atomix.io/
