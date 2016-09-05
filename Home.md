@@ -1,7 +1,7 @@
 Make it run, make it right, make it fast.
 
 ## Code-Examples
-  * http://www.programcreek.com
+  * http://www.programcreek.com/java-api-examples/index.php
   * https://samebug.io/
 
 ## Software Engineering:Conceptions
