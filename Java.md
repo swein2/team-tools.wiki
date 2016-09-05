@@ -29,6 +29,7 @@
   * http://fasterj.com/tools/gcloganalysers.shtml
   * http://gceasy.io/
 * java object layout http://openjdk.java.net/projects/code-tools/jol/
+* java 8 parameters http://docs.oracle.com/javase/8/docs/technotes/tools/unix/java.html
 
 ###Java Distributed 
 * Coordination & communication for a cluster node http://atomix.io/
