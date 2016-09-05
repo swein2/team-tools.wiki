@@ -25,7 +25,9 @@
 * jvm options http://q-redux.blogspot.ru/2011/01/inspecting-hotspot-jvm-options.html
 * jvm options http://javarevisited.blogspot.ru/2011/11/hotspot-jvm-options-java-examples.html
 * gc tuning http://www.oracle.com/technetwork/java/javase/gc-tuning-6-140523.html
-
+* gc log analyzers
+  * http://fasterj.com/tools/gcloganalysers.shtml
+  * http://gceasy.io/
 
 ###Java Distributed 
 * Coordination & communication for a cluster node http://atomix.io/
