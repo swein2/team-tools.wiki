@@ -14,47 +14,17 @@ Make it run, make it right, make it fast.
 * [Software Release Management For Small Teams](https://www.toptal.com/devops/guide-release-management-for-small-teams?utm_source=toptal&utm_medium=user&utm_campaign=blog_box&utm_content=lateral#remote-developer-job)
 * How to Deploy Software https://zachholman.com/posts/deploying-software
 
-
-
-
 ###Networking
 * Nice & fast cryo-over-tcp library https://github.com/EsotericSoftware/kryonet
 * JVM Serializers https://github.com/eishay/jvm-serializers/wiki
 * Odnoklassniki RPC https://github.com/odnoklassniki/one-nio/wiki
 * Shared Memory Sockets https://github.com/pcdv/jocket
 
-###Java Distributed 
-* Coordination & communication for a cluster node http://atomix.io/
-
 ##Markdown
 * Markdown reference https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 ## Formats
 * JSON https://learnxinyminutes.com/docs/json/
-
-##Rest & HTTP
-* Undertow http://undertow.io/
-  * docs http://undertow.io/undertow-docs/undertow-docs-1.3.0/
-  * variables http://undertow.io/undertow-docs/undertow-docs-1.3.0/predicates-attributes-handlers.html
-* URI Builder library https://github.com/damnhandy/Handy-URI-Templates
-* Fast
-  * HTTP servers performance https://www.techempower.com/benchmarks/#section=data-r12&hw=peak&test=plaintext
-  * JAX-RS Performance comparison https://github.com/smallnest/Jax-RS-Performance-Comparison
-  * rapidoid http://www.rapidoid.org/documentation.html
-* REST API Best Practices & Design http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
-* RestEASY vs Jersey vs CXF http://dummywarhead.blogspot.ru/2014/12/performance-comparison-of-jax-rs-20.html
-* Low latency http servlets http://blog.paralleluniverse.co/2016/03/30/http-server-benchmark/
-* transport: tomcat, jetty
-* jax-rs impl: cxf, jersey, resteasy
-* json obj mapper: jackson https://github.com/FasterXML/jackson-databind/
-  * tutorial#1 http://wiki.fasterxml.com/JacksonInFiveMinutes
-  * examples#1 http://www.mkyong.com/java/jackson-2-convert-java-object-to-from-json/
-* REST Documentation generator
-  * Carte https://github.com/Wiredcraft/carte , ex: http://wiredcraft.com/carte/
-  * Swagger https://github.com/swagger-api/swagger-core/wiki/Swagger-Core-JAX-RS-Project-Setup-1.5.X
-* Undertow http://undertow.io/
-  * docs http://undertow.io/undertow-docs/undertow-docs-1.3.0/index.html
-  * example with jaxrs http://www.thedevpiece.com/building-microservices-undertow-cdi-jaxrs/
 
 # Monitoring
 * graphite
@@ -71,13 +41,6 @@ Make it run, make it right, make it fast.
 * moqups.com
 * balsamiq mockups
 
-
-##Java Frameworks
-* All java frameworks & tools by type https://github.com/akullpp/awesome-java
-* Good java stack eplained https://dzone.com/articles/zlwell-written-java
-* ByteCode
-  * http://bytebuddy.net/
-  * JavaAssist 
 
 ## Interview & Training 
 * https://leetcode.com/
@@ -119,23 +82,6 @@ Make it run, make it right, make it fast.
 * capistrano
   * docs http://capistranorb.com/#
   * docs https://github.com/capistrano/capistrano/blob/master/README.md
-
-## Java:Coding
-  * Optional https://github.com/google/guava/wiki/UsingAndAvoidingNullExplained
-  * JMM
-    * (RU) http://www.javaspecialist.ru/2011/06/java-memory-model.html
-  * Microbenchmarks https://groups.google.com/forum/#!msg/mechanical-sympathy/m4opvy4xq3U/7lY8x8SvHgwJ
-  * java 8 time api
-    * ex https://gist.github.com/mscharhag/9195718
-    * tutorial (RU) https://habrahabr.ru/post/274905/
-  * code generation
-    * java assist http://tapestryjava.blogspot.ru/2006/09/javassist-vs-every-other-bytecode.html
-    * janino
-
-## Java:Concurrency
-  * JMM https://habrahabr.ru/post/133981/
-  * Memory barriers (in general) http://scrutator.me/post/2015/05/16/memory_barriers.aspx
-  * Publish via final http://stackoverflow.com/questions/22565155/cheapest-way-of-establishing-happens-before-with-non-final-field
 
 ## AI
   * Deep Learning intro (RU) https://geektimes.ru/company/mailru/blog/278326/
