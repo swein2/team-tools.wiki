@@ -3,6 +3,7 @@ Make it run, make it right, make it fast.
 ## Code-Examples
   * http://www.programcreek.com/java-api-examples/index.php
   * https://samebug.io/
+  * LOL https://www.livecoding.tv/
 
 ## Software Engineering:Conceptions
 * Event sourcing http://martinfowler.com/eaaDev/EventSourcing.html
