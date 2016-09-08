@@ -50,6 +50,7 @@ id_rsa.pub example:
 ```
 ssh-rsa AAAA....6w== user name
 ```
+* ~/.ssh/config http://nerderati.com/2011/03/17/simplify-your-life-with-an-ssh-config-file/
 * Linux videos https://www.youtube.com/user/itsemaev/videos
 
 # other
