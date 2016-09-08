@@ -1,3 +1,6 @@
+# Ansible
+* docs http://docs.ansible.com/ansible/playbooks.html
+
 # Ubuntu
 * Install jdk8 from Oracle 
 
