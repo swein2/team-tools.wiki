@@ -5,6 +5,9 @@
 * db rankings http://db-engines.com/en/ranking 
 
 ## BigData:Conceptions
+* Lambda architecture (RealTime + Batch) 
+  * https://www.mapr.com/developercentral/lambda-architecture
+  * https://www.oreilly.com/ideas/questioning-the-lambda-architecture
 * Rendezvous hashing https://en.wikipedia.org/wiki/Rendezvous_hashing
 * Book#1 http://dataintensive.net
 * Book#2 Highload2014 (RU)
