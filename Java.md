@@ -97,4 +97,6 @@
 ## Low Latency
 * http://www.coralblocks.com/
 
-## Protobuf https://habrahabr.ru/post/310032/ , http://www.protostuff.io/documentation/runtime-schema/
+## Serialization formats
+* Protobuf https://habrahabr.ru/post/310032/ , http://www.protostuff.io/documentation/runtime-schema/
+* CapNProto https://capnproto.org/
