@@ -97,4 +97,4 @@
 ## Low Latency
 * http://www.coralblocks.com/
 
-## Protobuf https://habrahabr.ru/post/310032/
+## Protobuf https://habrahabr.ru/post/310032/ , http://www.protostuff.io/documentation/runtime-schema/
