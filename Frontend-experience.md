@@ -66,6 +66,7 @@
     * tutorial https://spring.io/guides/tutorials/spring-security-and-angular-js/
   * angular#2
     * comparison vs react (RU) http://habrahabr.ru/post/274523/
+    * sample app https://plnkr.co/edit/KpDLgX9fym27XVPwaERo?p=preview
   * react
     * official tutorial https://facebook.github.io/react/docs/tutorial.html
     * tutorial#0 (RU) http://habrahabr.ru/post/275227/
