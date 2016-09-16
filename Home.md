@@ -59,6 +59,7 @@ Make it run, make it right, make it fast.
 * http://www.slideshare.net/helenaedelson/leveraging-kafka-for-big-data-in-real-time-bidding-analytics-ml-campaign-management-for-globally-distributed-data-flows
 * http://www.adopsinsider.com/ad-serving/how-does-ad-serving-work/
 * http://www.adopsinsider.com/ad-ops-basics/what-are-ad-tags/
+* Использование Cassandra для классификации пользователей в яндексе https://events.yandex.ru/lib/talks/2369/
 
 ## To-Watch
 * Linux guide (RU) https://vk.com/wall-54530371_68714
