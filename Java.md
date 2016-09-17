@@ -22,6 +22,7 @@
 * vaadin view is created twice https://vaadin.com/forum/#!/thread/3395652/3395651
 * JUL http://stackoverflow.com/questions/6020545/java-util-logging-logger-to-logback-using-slf4j
 * в vaadin может быть только 1 навигатор  http://stackoverflow.com/questions/20214763/vaadin-7-usage-of-ui-vs-navigatorviews
+* new grid control https://morevaadin.com/content/table-dead-long-live-grid
 
 ## LowLatency
 * Everything You Know About Latency Is Wrong http://bravenewgeek.com/everything-you-know-about-latency-is-wrong/
