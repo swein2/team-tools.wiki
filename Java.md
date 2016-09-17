@@ -15,6 +15,14 @@
 * spring boot + logback http://stackoverflow.com/questions/21723324/dlogback-configurationfile-logback-xml-ignored-when-running-spring-boot
 * spring boot + shell runner http://docs.spring.io/spring-boot/docs/current/reference/html/deployment-install.html
 
+## Vaadin
+Vaadin spring integration https://vaadin.com/docs/-/part/framework/advanced/advanced-spring.html
+Handle main view http://stackoverflow.com/questions/19270675/how-to-change-the-main-view-of-a-vaadin-7-application
+spring programmatic autowire http://stackoverflow.com/questions/4540713/add-bean-programatically-to-spring-web-app-context
+vaadin view is created twice https://vaadin.com/forum/#!/thread/3395652/3395651
+JUL http://stackoverflow.com/questions/6020545/java-util-logging-logger-to-logback-using-slf4j
+в vaadin может быть только 1 навигатор  http://stackoverflow.com/questions/20214763/vaadin-7-usage-of-ui-vs-navigatorviews
+
 ## LowLatency
 * Everything You Know About Latency Is Wrong http://bravenewgeek.com/everything-you-know-about-latency-is-wrong/
 * "How NOT to Measure Latency" by Gil Tene  https://www.youtube.com/watch?v=lJ8ydIuPFeU&feature=youtu.be
