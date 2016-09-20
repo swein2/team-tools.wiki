@@ -183,6 +183,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * use-case https://habrahabr.ru/company/yandex/blog/303282/#comment_9657818
 * Tarantool
   * Intro https://habrahabr.ru/company/bitrix/blog/309000/
+  * Architecture ideas behind the product https://habrahabr.ru/company/oleg-bunin/blog/310560/
 
 
 ### Cluster:Use-Cases
