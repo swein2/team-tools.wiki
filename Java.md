@@ -111,3 +111,6 @@
 ## Serialization formats
 * Protobuf https://habrahabr.ru/post/310032/ , http://www.protostuff.io/documentation/runtime-schema/
 * CapNProto https://capnproto.org/
+
+## Logback
+https://logging.apache.org/log4j/2.x/manual/garbagefree.html
