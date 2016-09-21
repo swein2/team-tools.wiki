@@ -95,6 +95,7 @@
   * Memory barriers (in general) http://scrutator.me/post/2015/05/16/memory_barriers.aspx
   * Publish via final http://stackoverflow.com/questions/22565155/cheapest-way-of-establishing-happens-before-with-non-final-field
   * Context switch time on Linux http://blog.tsunanet.net/2010/11/how-long-does-it-take-to-make-context.html
+  * Java Threading Overhead (ru) https://habrahabr.ru/company/hh/blog/280892/
 
 ## Networking
 * Nice & fast cryo-over-tcp library https://github.com/EsotericSoftware/kryonet
