@@ -114,4 +114,7 @@
 * CapNProto https://capnproto.org/
 
 ## Logback
-https://logging.apache.org/log4j/2.x/manual/garbagefree.html
+* https://logging.apache.org/log4j/2.x/manual/garbagefree.html
+
+## OAuth
+* https://habrahabr.ru/company/hh/blog/278957/
