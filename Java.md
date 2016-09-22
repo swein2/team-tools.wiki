@@ -109,6 +109,8 @@
 ## Low Latency
 * http://www.coralblocks.com/
 * Latensy measurement util https://github.com/LatencyUtils/LatencyUtils
+* Latensy measurement https://groups.google.com/forum/#!topic/mechanical-sympathy/I4JfZQ1GYi8
+* HdrHistogram https://github.com/HdrHistogram/HdrHistogram
 
 ## Serialization formats
 * Protobuf https://habrahabr.ru/post/310032/ , http://www.protostuff.io/documentation/runtime-schema/
