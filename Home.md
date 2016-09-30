@@ -1,5 +1,8 @@
 Make it run, make it right, make it fast.
 
+## Software-Stack Examples
+ * http://stackshare.io
+
 ## Code-Examples
   * http://www.programcreek.com/java-api-examples/index.php
   * https://samebug.io/
