@@ -3,6 +3,9 @@ Make it run, make it right, make it fast.
 ## Software-Stack Examples
  * http://stackshare.io
 
+## Conference
+* Как попасть на конференцию https://habrahabr.ru/company/Voximplant/blog/311588/
+
 ## Code-Examples
   * http://www.programcreek.com/java-api-examples/index.php
   * https://samebug.io/
