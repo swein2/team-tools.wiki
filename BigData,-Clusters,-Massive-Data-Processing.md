@@ -58,6 +58,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 ## BigData Systems
 * NO SQL RATING http://db-engines.com/en/ranking
 * Yahoo! Cloud Serving Benchmark https://github.com/brianfrankcooper/YCSB
+* Good NoSQL comparison by mail.ru https://habrahabr.ru/company/oleg-bunin/blog/312062/
 * Redis
   * Redis Overflow to Disk Alternatives http://stackoverflow.com/questions/18447380/is-there-something-like-redis-db-but-not-limited-with-ram-size
 * Cassandra
