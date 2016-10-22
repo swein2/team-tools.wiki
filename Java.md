@@ -85,6 +85,7 @@
   * Microbenchmarks https://groups.google.com/forum/#!msg/mechanical-sympathy/m4opvy4xq3U/7lY8x8SvHgwJ
   * java 8 time api
     * ex https://gist.github.com/mscharhag/9195718
+    * tutorial http://www.journaldev.com/2800/java-8-date-localdate-localdatetime-instant
     * tutorial (RU) https://habrahabr.ru/post/274905/
   * code generation
     * java assist http://tapestryjava.blogspot.ru/2006/09/javassist-vs-every-other-bytecode.html
