@@ -79,6 +79,7 @@
     * react fundamentals free course http://reactjsprogram.teachable.com/courses/reactjsfundamentals
     * why react is better than angular2 https://medium.freecodecamp.com/angular-2-versus-react-there-will-be-blood-66595faafd51#.ml57z7sx0
       * demos
+        * better react starter kit https://habrahabr.ru/post/313234/
         * react starter kit https://github.com/coryhouse/react-slingshot, https://github.com/coryhouse/react-flux-starter-kit
         * react demo project https://github.com/ipselon/sdr-bootstrap-prepack
         * react with Spring !! https://spring.io/guides/tutorials/react-and-spring-data-rest/       
