@@ -1,6 +1,7 @@
 # links
 
 ## fun
+  * (RU) comments! https://habrahabr.ru/post/313234/#comment_9872148
   * (RU)  Я веб-разработчик и уже 10 дней не могу написать простейшее приложение из песочницы  https://habrahabr.ru/post/277323/
   * Jquery vs React (RU) https://habrahabr.ru/post/308148/
   * JS Fatique https://segment.com/blog/the-deep-roots-of-js-fatigue/
