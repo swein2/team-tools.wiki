@@ -55,6 +55,7 @@ Make it run, make it right, make it fast.
 * https://stepic.org/
 
 ## RTB
+* https://habrahabr.ru/company/mobio/blog/313664/?utm_source=tm_megamozg&utm_medium=tm_block&utm_campaign=tm_promo
 * http://tech.adroll.com/#
 * https://blog.thumbtack.net/everyone-wants-to-do-real-time-bidding/
 * https://aws.amazon.com/blogs/aws/real-time-ad-impression-bids-using-dynamodb/
