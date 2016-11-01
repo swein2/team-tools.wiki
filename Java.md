@@ -90,6 +90,7 @@
   * code generation
     * java assist http://tapestryjava.blogspot.ru/2006/09/javassist-vs-every-other-bytecode.html
     * janino
+  * FP calculations in depth https://web.archive.org/web/20120819091816/http://www.concentric.net/~ttwang/tech/javafloat.htm
 
 ## Java:Concurrency
   * JMM https://habrahabr.ru/post/133981/
