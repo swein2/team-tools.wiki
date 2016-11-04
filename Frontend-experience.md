@@ -79,6 +79,7 @@
     * flux (RU)  https://medium.com/russian/%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-flux-%D0%B2-%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B0%D1%85-d59c03562ea#.4s1k9bjiv
     * react fundamentals free course http://reactjsprogram.teachable.com/courses/reactjsfundamentals
     * why react is better than angular2 https://medium.freecodecamp.com/angular-2-versus-react-there-will-be-blood-66595faafd51#.ml57z7sx0
+    * quora https://www.quora.com/Is-React-killing-Angular
       * demos
         * better react starter kit https://habrahabr.ru/post/313234/
         * react starter kit https://github.com/coryhouse/react-slingshot, https://github.com/coryhouse/react-flux-starter-kit
