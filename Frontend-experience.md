@@ -45,6 +45,7 @@
 # framework stack 
 
 ## Vaadin
+  * Vaading Pros and Cons https://blog.philipphauer.de/evaluating-vaadin-strengths-weaknesses/
   * Dashboard demo https://github.com/vaadin/dashboard-demo
   * Adress Book demo https://github.com/vaadin/addressbook
   * Samples https://demo.vaadin.com/book-examples/book
