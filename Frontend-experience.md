@@ -71,8 +71,9 @@
     * sample app https://plnkr.co/edit/KpDLgX9fym27XVPwaERo?p=preview
   * react
     * official tutorial https://facebook.github.io/react/docs/tutorial.html
+    * **react cheat sheet** http://ricostacruz.com/cheatsheets/react.html
     * **JSX** https://facebook.github.io/react/docs/jsx-in-depth.html
-    * tutorial#0 (RU) http://habrahabr.ru/post/275227/
+    * **tutorial#0** (RU) http://habrahabr.ru/post/275227/
     * tutorial#1 http://blog.andrewray.me/reactjs-for-stupid-people/
     * tutorial#2 https://www.pluralsight.com/courses/react-flux-building-applications
     * russian tutorial for react (RU) https://habrahabr.ru/post/279249/
