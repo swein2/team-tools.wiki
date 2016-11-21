@@ -123,3 +123,7 @@
 
 ## OAuth
 * https://habrahabr.ru/company/hh/blog/278957/
+
+
+## Drools
+* https://github.com/droolsjbpm/drools/blob/master/drools-examples/src/main/resources/org/drools/examples/petstore/PetStore.drl
