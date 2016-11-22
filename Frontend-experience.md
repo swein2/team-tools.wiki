@@ -21,7 +21,7 @@
   * js 5 / ECMA Script 5 (RU) http://es5.javascript.ru/
   * js 6 / ECMA Script 6 http://www.ecma-international.org/ecma-262/6.0/index.html
   * frontender magazine (blog) http://frontender.info
-
+  * Front-End Developer Starter Skills http://frontender.info/a-baseline-for-front-end-developers/
 ## books
   * Single Page Application Book  http://singlepageappbook.com/
   * online js book (ENG+RU) http://eloquentjavascript.net/
