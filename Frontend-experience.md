@@ -10,6 +10,7 @@
   * Выбираем стек js библиотек на 12 месяцев https://habrahabr.ru/post/308782/
 
 ## html + css + js dictionaries & specs
+  * js intro https://learnxinyminutes.com/docs/javascript/
   * intro to html + css + js (RU) https://habrahabr.ru/post/275729/
   * html + css + js http://help.dottoro.com/
   * html + css + js https://developer.mozilla.org/en-US/
@@ -22,6 +23,7 @@
   * js 6 / ECMA Script 6 http://www.ecma-international.org/ecma-262/6.0/index.html
   * frontender magazine (blog) http://frontender.info
   * Front-End Developer Starter Skills http://frontender.info/a-baseline-for-front-end-developers/
+
 ## books
   * Single Page Application Book  http://singlepageappbook.com/
   * online js book (ENG+RU) http://eloquentjavascript.net/
@@ -34,6 +36,9 @@
   * html + css + js http://brackets.io/
   * bootstrap studio https://bootstrapstudio.io/
   * frameworks https://habrahabr.ru/post/277547/
+  * online tools
+    * codepen http://codepen.io/
+    * jsfiddle https://jsfiddle.net/
   
 ## other links
   * http://www.revillweb.com/web-developers-what-should-you-be-learning-in-2014/
