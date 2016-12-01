@@ -101,9 +101,15 @@
 
 ## Networking
 * Nice & fast cryo-over-tcp library https://github.com/EsotericSoftware/kryonet
+  * see https://github.com/EsotericSoftware/kryo#quickstart
+  * see 
 * JVM Serializers https://github.com/eishay/jvm-serializers/wiki
 * Odnoklassniki RPC https://github.com/odnoklassniki/one-nio/wiki
 * Shared Memory Sockets https://github.com/pcdv/jocket
+
+## Logging
+* MinLog https://github.com/EsotericSoftware/minlog
+* Log4j2 & GC Free https://logging.apache.org/log4j/2.x/manual/garbagefree.html
 
 ## Compression
 * http://facebook.github.io/zstd/
@@ -118,8 +124,7 @@
 * Protobuf https://habrahabr.ru/post/310032/ , http://www.protostuff.io/documentation/runtime-schema/
 * CapNProto https://capnproto.org/
 
-## Logback
-* https://logging.apache.org/log4j/2.x/manual/garbagefree.html
+
 
 ## OAuth
 * https://habrahabr.ru/company/hh/blog/278957/
