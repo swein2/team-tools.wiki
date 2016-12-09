@@ -16,7 +16,7 @@ Make it run, make it right, make it fast.
 * Event sourcing http://martinfowler.com/eaaDev/EventSourcing.html
 * Disruptor http://lmax-exchange.github.io/disruptor/
 * Why Linked List sux http://larshagencpp.github.io/blog/2016/05/01/a-cache-miss-is-not-a-cache-miss
-
+* С & Low level x86 https://habrahabr.ru/company/mailru/blog/317180/
 
 ## Process
 * [Software Release Management For Small Teams](https://www.toptal.com/devops/guide-release-management-for-small-teams?utm_source=toptal&utm_medium=user&utm_campaign=blog_box&utm_content=lateral#remote-developer-job)
