@@ -95,6 +95,7 @@
         * react starter kit https://github.com/coryhouse/react-slingshot, https://github.com/coryhouse/react-flux-starter-kit
         * react demo project https://github.com/ipselon/sdr-bootstrap-prepack
         * react with Spring !! https://spring.io/guides/tutorials/react-and-spring-data-rest/       
+        * *popular react starter kits* http://andrewhfarmer.com/starter-project/
      * react controls 
         * http://react-toolbox.com/#/components/button
         * https://react.rocks/      
