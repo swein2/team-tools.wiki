@@ -1,5 +1,6 @@
 # Process
 * Badoo https://habrahabr.ru/company/badoo/blog/317700/
+* Баланс автотестов https://habrahabr.ru/company/badoo/blog/313878/
 
 # Gitlab 
 * Gitlab https://about.gitlab.com/products/
