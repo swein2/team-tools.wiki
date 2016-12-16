@@ -1,3 +1,6 @@
+# Process
+* Badoo https://habrahabr.ru/company/badoo/blog/317700/
+
 # Graphite
 * http://taint.org/2014/01/16/145944a.html
 
