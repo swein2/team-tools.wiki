@@ -67,6 +67,7 @@ Make it run, make it right, make it fast.
 * http://www.adopsinsider.com/ad-serving/how-does-ad-serving-work/
 * http://www.adopsinsider.com/ad-ops-basics/what-are-ad-tags/
 * Использование Cassandra для классификации пользователей в яндексе https://events.yandex.ru/lib/talks/2369/
+* DSP на .Net под Windows. Джедайской Силы Пост https://habrahabr.ru/company/targetix/blog/261745/
 
 ## To-Watch
 * Linux guide (RU) https://vk.com/wall-54530371_68714
