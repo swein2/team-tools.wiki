@@ -2,6 +2,7 @@ Make it run, make it right, make it fast.
 
 ## Software-Stack Examples
  * http://stackshare.io
+ * Техподдержка http://helprace.com/
 
 ## Conference
 * Как попасть на конференцию https://habrahabr.ru/company/Voximplant/blog/311588/
