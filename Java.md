@@ -113,6 +113,10 @@
 ## Logging
 * MinLog https://github.com/EsotericSoftware/minlog
 * Log4j2 & GC Free https://logging.apache.org/log4j/2.x/manual/garbagefree.html
+* Log4j GC Free logging
+    http://stackoverflow.com/questions/38097884/log4j-gc-free-performance
+    https://logging.apache.org/log4j/2.x/manual/garbagefree.html#Layouts
+
 
 ## Compression
 * http://facebook.github.io/zstd/
