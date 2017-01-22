@@ -79,6 +79,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * Spark-Cassandra integration https://www.codementor.io/data-science/tutorial/installing-cassandra-spark-linux-debian-ubuntu-14
   * Spark-Cassandra #2 http://www.datastax.com/dev/blog/zen-art-spark-maintenance 
   * Spark-Cassandra #3 http://www.slideshare.net/patrickmcfadin/apache-cassandra-apache-spark-for-time-series-data
+* Flink https://flink.apache.org
 * BlinkDB for fast probability queries for TBs of data http://blinkdb.org/
 * Fast Distributed File System http://alluxio.org/documentation/v1.0.1/en/
 * Mongo
