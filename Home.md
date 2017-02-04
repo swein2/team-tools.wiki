@@ -4,6 +4,10 @@ Make it run, make it right, make it fast.
  * http://stackshare.io
  * Техподдержка http://helprace.com/
 
+## Fonts
+ * all fonts http://s9w.io/font_compare/
+ * hack font http://sourcefoundry.org/hack/
+
 ## Conference
 * Как попасть на конференцию https://habrahabr.ru/company/Voximplant/blog/311588/
 
