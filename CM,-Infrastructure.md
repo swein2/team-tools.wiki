@@ -41,6 +41,9 @@ http://superuser.com/questions/735269/why-does-yast-now-show-lines-as-lqqqqqqqqq
 sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to 1080
 sudo iptables-save
 ```
+* ssh port forwaring
+http://unix.stackexchange.com/questions/115897/whats-ssh-port-forwarding-and-whats-the-difference-between-ssh-local-and-remot
+
 * top-like commands
 ```
 sudo apt-get install iptraf
