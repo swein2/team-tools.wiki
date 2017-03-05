@@ -1,0 +1,1 @@
+* Без ТЗ https://habrahabr.ru/post/315624/
