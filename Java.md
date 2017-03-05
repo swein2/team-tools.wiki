@@ -18,6 +18,16 @@
 * spring boot + logback http://stackoverflow.com/questions/21723324/dlogback-configurationfile-logback-xml-ignored-when-running-spring-boot
 * spring boot + shell runner http://docs.spring.io/spring-boot/docs/current/reference/html/deployment-install.html
 
+## ORM
+* JPA Wikibook https://en.wikibooks.org/wiki/Java_Persistence/OneToMany
+* Hibernate tutorial http://docs.jboss.org/hibernate/annotations/3.5/reference/en/html_single/
+*  Issues
+  * http://stackoverflow.com/questions/11938253/jpa-joincolumn-vs-mappedby
+  * http://stackoverflow.com/questions/35143661/spring-data-jpa-delete-child-entities-instead-of-setting-to-null-  on-update
+  * http://stackoverflow.com/questions/17356569/why-is-openjpa-calling-update-before-delete
+  * http://stackoverflow.com/questions/29172313/spring-data-repository-does-not-delete-manytoone-entity
+  * https://jira.spring.io/browse/DATAJPA-727
+
 ## Vaadin
 * Vaadin spring integration https://vaadin.com/docs/-/part/framework/advanced/advanced-spring.html
 * Handle main view http://stackoverflow.com/questions/19270675/how-to-change-the-main-view-of-a-vaadin-7-application
