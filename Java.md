@@ -1,6 +1,3 @@
-## It must-read
-* Без ТЗ https://habrahabr.ru/post/315624/
-
 ## Spring
 * spring boot starter https://start.spring.io/
 * spring boot web 
