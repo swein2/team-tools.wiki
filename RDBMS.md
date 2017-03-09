@@ -20,6 +20,7 @@
   * DataTypes https://www.postgresql.org/docs/9.3/static/datatype.html
   * PostgreXL http://www.postgres-xl.org
   * PostgreXl config example (RU) https://habrahabr.ru/post/253017/
+  * Postgres vs Mysql (uber case) https://m.habrahabr.ru/company/centosadmin/blog/322624/
 * mysql 
   * distributed transactions https://www.percona.com/live/mysql-conference-2013/sites/default/files/slides/XA_final.pdf
   * multi-master https://www.percona.com/live/mysql-conference-2013/sites/default/files/slides/mysql-multi-master-state-of-art-2013-04-24_0.pdf
