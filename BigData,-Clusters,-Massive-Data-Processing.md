@@ -67,6 +67,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
   * Best practices in data modelling http://www.ebaytechblog.com/2012/07/16/cassandra-data-modeling-best-practices-part-1/ http://www.datastax.com/dev/blog/basic-rules-of-cassandra-data-modeling
   * Secondary Index Issues http://stackoverflow.com/questions/29692738/how-do-secondary-indexes-work-in-cassandra, http://www.wentnet.com/blog/?p=77
   * Node size https://www.quora.com/How-much-data-can-a-single-node-in-a-Cassandra-cluster-handle-Are-there-configuration-settings-to-set-the-data-size-limit-the-data-size-on-the-node
+  * Cassandra considered better than Mongo https://habrahabr.ru/post/323694/
 * Spark
   * Making big data analytics in real-time http://www.slideshare.net/anhphuoc7/making-big-data-analytics-interactive-and-realtime-15513853
   * Parse Logs on Spark https://databricks.gitbooks.io/databricks-spark-reference-applications/content/logs_analyzer/chapter1/spark.html
