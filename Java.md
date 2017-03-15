@@ -135,8 +135,14 @@
 * HdrHistogram https://github.com/HdrHistogram/HdrHistogram
 
 ## Serialization formats
-* Protobuf https://habrahabr.ru/post/310032/ , http://www.protostuff.io/documentation/runtime-schema/
+* Protobuf 
+   * https://habrahabr.ru/post/310032/ , http://www.protostuff.io/documentation/runtime-schema/
+   * Protobuf https://developers.google.com/protocol-buffers/docs/reference/
+   * Grpc http://www.grpc.io/docs/guides/
 * CapNProto https://capnproto.org/
+* Protobuf vs Json http://blog.codeclimate.com/blog/2014/06/05/choose-protocol-buffers/
+
+
 
 
 
