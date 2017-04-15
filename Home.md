@@ -88,6 +88,7 @@ Make it run, make it right, make it fast.
 * Полный курс (ШАД) https://www.youtube.com/playlist?list=PLJOzdkh8T5kp99tGTEFjH_b9zqEQiiBtC
 * Deep Learning https://habrahabr.ru/company/surfingbird/blog/307204/
 * Топ 100 постов по ML https://habrahabr.ru/post/307598/
+* BOOK http://www.deeplearningbook.org/
 
 ## DevOps
 * capistrano
