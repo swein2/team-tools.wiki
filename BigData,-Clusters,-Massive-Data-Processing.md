@@ -155,6 +155,7 @@ Fully ACID systems are PC/EC in PACELC. They refuse to give up consistency, and 
 
 ## Cluster:Messaging
 * Nats http://nats.io/about/
+* http://nanomsg.org
 * Kafka
   * Tutorial http://kafka.apache.org/documentation.html
   * Kafka Explained http://www.michael-noll.com/blog/2013/03/13/running-a-multi-broker-apache-kafka-cluster-on-a-single-node/
