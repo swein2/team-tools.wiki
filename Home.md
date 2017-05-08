@@ -83,20 +83,10 @@ Make it run, make it right, make it fast.
 * Cloud containers https://habrahabr.ru/post/276539/
 * Docker https://zwischenzugs.wordpress.com/2016/04/12/hitler-uses-docker-annotated/
 
-## Machine Learning
-* Краткий курс (Computer Science Center) http://vk.com/wall-54530371_78353
-* Полный курс (ШАД) https://www.youtube.com/playlist?list=PLJOzdkh8T5kp99tGTEFjH_b9zqEQiiBtC
-* Deep Learning https://habrahabr.ru/company/surfingbird/blog/307204/
-* Топ 100 постов по ML https://habrahabr.ru/post/307598/
-* BOOK http://www.deeplearningbook.org/
-
 ## DevOps
 * capistrano
   * docs http://capistranorb.com/#
   * docs https://github.com/capistrano/capistrano/blob/master/README.md
-
-## AI
-  * Deep Learning intro (RU) https://geektimes.ru/company/mailru/blog/278326/
 
 ## Web
   * Browser Optimizations for content prefetch https://www.igvita.com/posa/high-performance-networking-in-google-chrome/
