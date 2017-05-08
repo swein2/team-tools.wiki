@@ -6,3 +6,4 @@
 * BOOK http://www.deeplearningbook.org/
 * Deep Learning intro (RU) https://geektimes.ru/company/mailru/blog/278326/
 * http://www.fast.ai/
+* https://habrahabr.ru/post/328138/
