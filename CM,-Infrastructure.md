@@ -65,6 +65,7 @@ ssh-rsa AAAA....6w== user name
 ```
 * ~/.ssh/config http://nerderati.com/2011/03/17/simplify-your-life-with-an-ssh-config-file/
 * Linux videos https://www.youtube.com/user/itsemaev/videos
+* Linux stack tuning https://strizhechenko.github.io/2017/04/13/linux-network-stack-remarks.html#%D0%9A%D0%B0%D0%BA-%D0%BC%D0%BE%D0%BD%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%82%D1%8C-%D0%B8-%D1%82%D1%8E%D0%BD%D0%B8%D1%82%D1%8C-%D1%81%D0%B5%D1%82%D0%B5%D0%B2%D0%BE%D0%B9-%D1%81%D1%82%D0%B5%D0%BA-%D0%BD%D0%B5-%D0%BE%D1%81%D0%BE%D0%B1%D0%BE-%D0%B2-%D0%BD%D0%B5%D0%B3%D0%BE-%D0%B2%D0%BD%D0%B8%D0%BA%D0%B0%D1%8F
 
 # other
  * graylog2 https://habrahabr.ru/post/282974/ 
