@@ -6,6 +6,7 @@ Make it run, make it right, make it fast.
 
 ## Architecture
  * https://habrahabr.ru/post/329076/
+ * https://habrahabr.ru/post/310310/#comment_9825136
 
 ## Fonts
  * all fonts http://s9w.io/font_compare/
