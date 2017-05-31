@@ -6,6 +6,7 @@
   * intro to html + css + js (RU) https://habrahabr.ru/post/275729/
   * html + css + js http://help.dottoro.com/
   * html + css + js https://developer.mozilla.org/en-US/
+  * JS Reference https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
   * html + css + js http://htmldog.com/
   * Front-End Developer Handbook https://frontendmasters.gitbooks.io/front-end-handbook/content/index.html
   * browser support http://caniuse.com/
