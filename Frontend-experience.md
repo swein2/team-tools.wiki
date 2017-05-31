@@ -18,6 +18,7 @@
 
 ## books
   * Single Page Application Book  http://singlepageappbook.com/
+  * online js book (RU) http://learn.javascript.ru/es-modern
   * online js book (ENG+RU) http://eloquentjavascript.net/
   * online js book (RU) https://learn.javascript.ru/
   * online js book#2 (RU) http://gabdrahimov.ru/javascript-oglavlenie
